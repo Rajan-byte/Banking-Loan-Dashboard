@@ -1,0 +1,1001 @@
+Customer_ID,Gender,Age,Marital_Status,Education,Employment_Type,Annual_Income,Loan_Amount,Loan_Type,Loan_Term,Interest_Rate,Credit_Score,Loan_Status,Default,Region,Application_Date
+C0001,Male,37,Divorced,Not Graduate,Salaried,110811,482964,Home,72,9.56,807,Approved,No,East,2024-08-03
+C0002,Female,29,Married,Graduate,Self-Employed,100437,330488,Personal,72,9.82,526,Approved,No,East,2024-12-05
+C0003,Male,53,Single,Not Graduate,Self-Employed,123749,433834,Car,36,12.58,619,Rejected,No,North,2024-05-18
+C0004,Male,40,Single,Not Graduate,Salaried,54148,378747,Education,24,7.82,481,Approved,No,North,2024-09-29
+C0005,Male,33,Divorced,Graduate,Self-Employed,81240,474450,Education,48,8.18,385,Rejected,No,South,2024-01-17
+C0006,Female,48,Single,Not Graduate,Self-Employed,128169,328258,Personal,48,14.25,766,Rejected,No,West,2024-07-20
+C0007,Male,49,Married,Graduate,Self-Employed,145607,253724,Personal,48,5.56,352,Rejected,No,South,2024-09-21
+C0008,Male,33,Divorced,Graduate,Self-Employed,108454,206202,Car,48,9.86,534,Approved,No,East,2024-11-15
+C0009,Male,55,Married,Not Graduate,Self-Employed,132230,30525,Car,36,14.13,732,Approved,No,South,2024-06-08
+C0010,Female,26,Married,Graduate,Self-Employed,148933,84818,Car,12,11.1,795,Rejected,No,South,2024-08-08
+C0011,Male,38,Single,Not Graduate,Self-Employed,105076,119589,Home,36,10.46,399,Approved,No,East,2024-10-16
+C0012,Male,25,Divorced,Graduate,Salaried,97116,150406,Home,48,7.5,702,Approved,Yes,East,2024-10-08
+C0013,Male,45,Divorced,Graduate,Salaried,73459,99715,Personal,36,8.43,695,Approved,No,East,2024-09-06
+C0014,Male,22,Single,Graduate,Self-Employed,58402,198839,Home,48,13.52,826,Approved,No,East,2024-09-17
+C0015,Female,30,Married,Not Graduate,Salaried,77727,273788,Car,60,10.59,714,Approved,No,North,2024-01-20
+C0016,Male,50,Married,Not Graduate,Salaried,58578,368298,Car,72,10.15,762,Approved,No,West,2024-09-30
+C0017,Female,25,Married,Graduate,Self-Employed,110453,431149,Home,12,6.0,840,Approved,No,West,2024-09-18
+C0018,Female,53,Married,Graduate,Salaried,42318,262438,Education,60,5.16,663,Approved,No,East,2024-03-02
+C0019,Female,21,Divorced,Not Graduate,Self-Employed,95715,310613,Personal,24,14.64,429,Approved,No,West,2024-06-05
+C0020,Male,38,Divorced,Not Graduate,Self-Employed,97787,431903,Education,36,8.77,383,Approved,No,West,2024-11-19
+C0021,Female,52,Single,Graduate,Self-Employed,131435,373753,Personal,24,11.03,570,Approved,No,West,2024-02-15
+C0022,Male,31,Single,Graduate,Salaried,105029,450872,Education,36,5.8,543,Approved,No,West,2024-04-01
+C0023,Female,41,Divorced,Not Graduate,Salaried,40466,415591,Home,72,11.83,687,Approved,No,East,2024-05-11
+C0024,Female,46,Divorced,Not Graduate,Salaried,115742,332350,Personal,60,14.33,513,Approved,No,South,2024-01-21
+C0025,Female,45,Married,Not Graduate,Salaried,65475,363606,Personal,72,10.76,465,Approved,No,South,2024-06-26
+C0026,Female,42,Married,Not Graduate,Self-Employed,80142,172679,Personal,48,6.26,358,Rejected,No,South,2024-02-16
+C0027,Female,47,Single,Not Graduate,Self-Employed,105160,88178,Car,72,10.82,803,Approved,No,North,2024-04-06
+C0028,Female,33,Divorced,Graduate,Salaried,46564,422209,Car,72,12.66,422,Rejected,Yes,West,2024-03-03
+C0029,Female,53,Single,Not Graduate,Self-Employed,42412,180458,Education,48,9.06,712,Approved,No,East,2024-05-08
+C0030,Female,54,Divorced,Graduate,Self-Employed,113526,259466,Home,36,13.8,438,Approved,Yes,East,2024-07-06
+C0031,Male,61,Married,Not Graduate,Salaried,71001,444503,Car,48,11.49,528,Approved,No,North,2024-10-07
+C0032,Male,55,Single,Graduate,Self-Employed,77649,91724,Personal,60,13.99,573,Approved,No,East,2024-05-21
+C0033,Female,21,Single,Not Graduate,Salaried,80957,234204,Car,72,11.24,738,Approved,No,South,2024-09-16
+C0034,Female,41,Divorced,Not Graduate,Self-Employed,55517,491524,Home,48,6.31,417,Approved,No,North,2024-01-25
+C0035,Female,26,Married,Graduate,Salaried,33156,101393,Car,72,8.1,782,Approved,Yes,East,2024-12-22
+C0036,Male,48,Single,Graduate,Self-Employed,43064,394458,Personal,60,7.02,694,Approved,No,North,2024-03-12
+C0037,Female,37,Married,Not Graduate,Self-Employed,45711,81312,Education,24,14.09,759,Approved,No,North,2024-04-08
+C0038,Male,25,Single,Not Graduate,Salaried,50106,496587,Personal,60,12.6,377,Rejected,No,East,2024-06-08
+C0039,Male,51,Married,Not Graduate,Salaried,85458,342468,Home,12,11.76,711,Approved,No,South,2024-04-24
+C0040,Male,25,Divorced,Not Graduate,Salaried,36589,76196,Education,12,8.01,374,Approved,No,East,2024-09-12
+C0041,Male,58,Single,Not Graduate,Salaried,109272,75014,Car,12,6.84,594,Approved,No,West,2024-08-24
+C0042,Male,23,Single,Graduate,Self-Employed,106511,406426,Car,72,12.56,320,Approved,No,West,2024-08-20
+C0043,Female,43,Married,Graduate,Self-Employed,121754,146994,Car,36,9.74,470,Rejected,Yes,East,2024-03-26
+C0044,Female,57,Married,Not Graduate,Salaried,27214,434505,Education,36,7.26,314,Approved,No,South,2024-02-21
+C0045,Female,57,Single,Graduate,Self-Employed,116117,38340,Personal,36,11.17,510,Approved,No,West,2024-08-11
+C0046,Female,30,Divorced,Graduate,Salaried,105731,306994,Education,72,5.4,385,Rejected,No,West,2024-02-21
+C0047,Female,30,Married,Graduate,Salaried,130118,455200,Education,60,8.26,448,Approved,No,East,2024-09-28
+C0048,Male,39,Married,Not Graduate,Self-Employed,146479,118711,Home,36,9.69,671,Approved,No,East,2024-01-12
+C0049,Female,37,Married,Graduate,Self-Employed,47127,220250,Education,24,6.48,779,Rejected,No,East,2024-09-11
+C0050,Female,41,Single,Not Graduate,Salaried,25141,16094,Car,12,14.85,450,Approved,Yes,North,2024-07-13
+C0051,Male,34,Single,Graduate,Salaried,48884,355103,Personal,60,7.09,440,Approved,No,North,2024-12-12
+C0052,Female,29,Single,Not Graduate,Salaried,110421,431634,Personal,12,6.3,368,Approved,No,North,2024-08-05
+C0053,Male,21,Single,Graduate,Self-Employed,22708,272885,Personal,36,7.04,559,Approved,No,East,2024-09-13
+C0054,Female,33,Divorced,Not Graduate,Self-Employed,38375,116585,Car,60,12.69,820,Approved,No,South,2024-07-05
+C0055,Male,24,Divorced,Not Graduate,Self-Employed,35088,470590,Car,48,9.26,670,Rejected,No,West,2024-11-05
+C0056,Female,21,Single,Graduate,Self-Employed,77615,389708,Car,24,10.65,718,Approved,No,North,2024-06-08
+C0057,Female,60,Divorced,Not Graduate,Salaried,130138,73798,Car,36,5.21,400,Rejected,No,South,2024-10-28
+C0058,Male,52,Married,Not Graduate,Salaried,65046,383170,Car,36,5.34,542,Rejected,No,East,2024-12-08
+C0059,Male,54,Married,Not Graduate,Salaried,30014,206604,Education,24,9.46,811,Approved,No,North,2024-07-05
+C0060,Male,48,Married,Not Graduate,Salaried,84425,115130,Car,24,13.17,394,Approved,No,East,2024-05-24
+C0061,Male,51,Single,Not Graduate,Salaried,23273,289308,Car,48,13.85,525,Approved,No,South,2024-07-17
+C0062,Male,28,Married,Not Graduate,Salaried,67135,171667,Car,36,5.87,817,Rejected,No,North,2024-04-28
+C0063,Male,59,Divorced,Not Graduate,Self-Employed,122842,35257,Car,72,10.38,513,Rejected,No,North,2024-04-06
+C0064,Male,46,Single,Not Graduate,Self-Employed,50881,412427,Personal,36,14.13,366,Approved,No,North,2024-05-28
+C0065,Male,54,Divorced,Graduate,Salaried,117022,363133,Car,12,8.88,695,Approved,No,North,2024-05-30
+C0066,Female,23,Married,Graduate,Salaried,98077,403448,Education,60,13.3,311,Approved,No,South,2024-10-20
+C0067,Female,32,Married,Not Graduate,Self-Employed,28712,465969,Education,60,6.34,536,Rejected,No,North,2024-08-17
+C0068,Male,21,Married,Not Graduate,Self-Employed,94704,57691,Education,12,14.35,698,Approved,No,West,2024-11-04
+C0069,Female,64,Single,Graduate,Self-Employed,72874,487981,Home,60,12.51,706,Approved,Yes,West,2024-01-14
+C0070,Female,25,Divorced,Graduate,Self-Employed,89087,84768,Personal,24,14.41,779,Rejected,No,East,2024-08-25
+C0071,Female,50,Single,Graduate,Salaried,32297,423829,Car,60,11.77,521,Approved,No,North,2024-04-18
+C0072,Female,50,Single,Not Graduate,Salaried,129269,19026,Home,60,8.63,455,Approved,Yes,West,2024-08-22
+C0073,Male,37,Married,Graduate,Salaried,47128,451751,Car,12,14.38,727,Approved,Yes,West,2024-02-03
+C0074,Female,43,Single,Not Graduate,Salaried,88368,230162,Home,48,7.76,457,Approved,No,West,2024-11-07
+C0075,Male,35,Single,Not Graduate,Salaried,114019,298052,Home,60,8.32,715,Approved,No,South,2024-12-17
+C0076,Female,57,Married,Graduate,Self-Employed,107599,450329,Education,72,12.01,625,Rejected,No,North,2024-01-10
+C0077,Female,41,Single,Not Graduate,Salaried,108499,24610,Education,60,12.65,670,Approved,No,South,2024-12-29
+C0078,Female,34,Married,Not Graduate,Self-Employed,98958,182718,Home,48,14.29,643,Approved,No,South,2024-07-17
+C0079,Male,22,Married,Not Graduate,Salaried,52920,330329,Education,12,7.05,561,Approved,No,West,2024-08-31
+C0080,Female,31,Married,Not Graduate,Salaried,140442,339711,Home,48,12.98,582,Approved,No,West,2024-08-22
+C0081,Male,59,Married,Graduate,Salaried,31156,183646,Personal,12,12.39,528,Approved,No,East,2024-10-01
+C0082,Female,58,Single,Graduate,Salaried,31108,227123,Education,24,5.64,579,Rejected,Yes,North,2024-05-14
+C0083,Male,54,Married,Not Graduate,Salaried,51845,303326,Education,12,8.87,589,Rejected,No,North,2024-09-23
+C0084,Female,58,Married,Not Graduate,Self-Employed,22800,383280,Education,24,7.83,346,Approved,No,West,2024-01-04
+C0085,Male,54,Single,Graduate,Self-Employed,148832,398786,Personal,24,8.04,513,Approved,No,West,2024-01-07
+C0086,Male,38,Single,Not Graduate,Self-Employed,123614,496006,Home,12,14.83,323,Approved,No,North,2024-02-29
+C0087,Female,50,Divorced,Graduate,Salaried,62712,24288,Car,72,11.43,620,Rejected,Yes,East,2024-05-01
+C0088,Male,35,Single,Not Graduate,Salaried,22610,345968,Education,36,12.18,573,Approved,No,West,2024-08-05
+C0089,Female,47,Single,Not Graduate,Self-Employed,97603,428093,Home,12,14.77,612,Rejected,No,East,2024-06-21
+C0090,Female,54,Divorced,Graduate,Salaried,53872,89425,Personal,60,8.77,662,Approved,No,South,2024-01-02
+C0091,Female,58,Single,Graduate,Salaried,30728,5917,Car,72,13.02,679,Rejected,No,West,2024-05-18
+C0092,Female,53,Single,Graduate,Self-Employed,115102,342746,Education,72,9.35,769,Rejected,Yes,South,2024-01-19
+C0093,Female,44,Single,Graduate,Salaried,115319,493256,Personal,60,13.7,415,Rejected,No,West,2024-02-10
+C0094,Female,35,Single,Not Graduate,Self-Employed,142049,331719,Personal,36,6.81,341,Approved,No,South,2024-09-06
+C0095,Female,50,Divorced,Graduate,Salaried,40583,339662,Car,72,14.48,678,Approved,No,West,2024-09-03
+C0096,Female,62,Single,Not Graduate,Self-Employed,105774,258187,Home,24,7.19,505,Approved,No,East,2024-11-09
+C0097,Female,37,Single,Graduate,Salaried,27263,44104,Education,36,8.26,765,Rejected,No,East,2024-10-28
+C0098,Female,25,Divorced,Graduate,Salaried,146374,154134,Education,60,12.56,579,Approved,No,East,2024-11-01
+C0099,Female,49,Married,Not Graduate,Self-Employed,87450,284143,Home,36,8.94,417,Rejected,Yes,South,2024-11-02
+C0100,Male,24,Divorced,Graduate,Salaried,109285,267091,Home,12,11.08,536,Rejected,No,East,2024-06-16
+C0101,Male,30,Married,Graduate,Salaried,39456,460061,Home,36,9.45,608,Approved,No,South,2024-05-27
+C0102,Female,37,Divorced,Graduate,Self-Employed,111118,408157,Car,24,12.42,755,Rejected,No,West,2024-01-10
+C0103,Female,30,Divorced,Graduate,Salaried,85942,66169,Car,12,7.28,774,Approved,No,South,2024-05-27
+C0104,Female,37,Single,Not Graduate,Self-Employed,33689,159542,Education,48,5.58,399,Approved,No,West,2024-07-23
+C0105,Female,40,Married,Not Graduate,Salaried,52934,134744,Car,60,8.0,560,Approved,No,North,2024-05-25
+C0106,Female,44,Single,Graduate,Salaried,53276,377828,Personal,60,9.74,604,Approved,No,North,2024-12-25
+C0107,Female,25,Married,Graduate,Salaried,136349,64821,Education,36,6.68,653,Rejected,No,North,2024-08-30
+C0108,Female,54,Divorced,Graduate,Salaried,149336,222741,Car,72,8.55,585,Approved,Yes,South,2024-08-09
+C0109,Female,26,Divorced,Not Graduate,Self-Employed,121968,254265,Home,12,9.0,627,Approved,No,North,2024-12-30
+C0110,Male,22,Married,Not Graduate,Salaried,39873,442651,Personal,48,5.57,402,Approved,No,North,2024-01-05
+C0111,Female,33,Single,Not Graduate,Self-Employed,33050,402745,Home,12,10.83,362,Rejected,No,North,2024-07-10
+C0112,Male,63,Single,Not Graduate,Salaried,86216,219127,Education,60,13.84,581,Approved,No,West,2024-02-24
+C0113,Female,63,Single,Graduate,Salaried,104444,279336,Home,12,6.52,740,Rejected,Yes,East,2024-07-08
+C0114,Female,31,Single,Graduate,Salaried,104040,341246,Car,48,10.98,592,Approved,No,South,2024-11-16
+C0115,Male,43,Divorced,Graduate,Salaried,41644,208834,Car,72,11.65,306,Approved,No,North,2024-05-08
+C0116,Female,36,Divorced,Not Graduate,Self-Employed,82021,239538,Education,36,9.19,391,Approved,No,West,2024-07-01
+C0117,Male,51,Divorced,Graduate,Self-Employed,57125,382038,Home,24,12.01,489,Approved,No,East,2024-04-18
+C0118,Female,31,Divorced,Not Graduate,Self-Employed,86899,91795,Education,12,9.11,775,Rejected,No,East,2024-12-11
+C0119,Female,36,Divorced,Not Graduate,Self-Employed,62291,170159,Home,24,10.05,810,Approved,No,East,2024-05-18
+C0120,Male,28,Single,Graduate,Salaried,55060,333821,Personal,60,5.07,761,Rejected,No,West,2024-04-22
+C0121,Female,24,Single,Graduate,Self-Employed,21538,140699,Car,36,11.92,352,Approved,No,North,2024-07-12
+C0122,Male,60,Single,Graduate,Self-Employed,56176,454757,Education,36,11.61,785,Approved,No,East,2024-10-07
+C0123,Female,24,Single,Not Graduate,Salaried,142430,248877,Personal,12,5.38,789,Rejected,No,West,2024-01-28
+C0124,Male,45,Divorced,Not Graduate,Salaried,61520,204298,Personal,72,8.68,663,Rejected,No,West,2024-06-28
+C0125,Male,23,Divorced,Graduate,Salaried,45675,401471,Education,36,14.79,411,Approved,Yes,South,2024-03-22
+C0126,Female,52,Divorced,Graduate,Salaried,38287,193505,Education,12,9.21,708,Approved,Yes,West,2024-02-13
+C0127,Female,23,Married,Not Graduate,Self-Employed,20174,141285,Personal,12,10.02,306,Approved,Yes,East,2024-10-23
+C0128,Male,47,Single,Graduate,Self-Employed,112268,107412,Home,24,14.1,496,Approved,No,East,2024-05-11
+C0129,Female,49,Single,Not Graduate,Salaried,54998,24404,Personal,36,12.17,666,Rejected,Yes,West,2024-03-15
+C0130,Female,52,Divorced,Not Graduate,Salaried,122591,121545,Education,12,10.82,549,Rejected,No,East,2024-05-22
+C0131,Female,39,Single,Graduate,Salaried,73312,423596,Personal,24,12.98,539,Approved,No,West,2024-05-16
+C0132,Male,41,Single,Graduate,Self-Employed,32112,227128,Home,48,13.64,679,Rejected,Yes,East,2024-08-12
+C0133,Male,25,Divorced,Graduate,Self-Employed,125410,155245,Car,24,9.57,770,Approved,No,South,2024-05-18
+C0134,Male,38,Married,Graduate,Salaried,95225,189099,Car,24,9.75,754,Approved,No,North,2024-08-11
+C0135,Male,48,Married,Not Graduate,Salaried,64814,291133,Personal,12,8.86,665,Approved,No,South,2024-09-06
+C0136,Male,62,Married,Not Graduate,Self-Employed,105091,266657,Home,60,14.67,589,Approved,No,South,2024-07-20
+C0137,Male,42,Divorced,Not Graduate,Salaried,70719,375250,Car,60,11.97,702,Approved,No,North,2024-02-27
+C0138,Male,41,Single,Graduate,Salaried,149887,291663,Personal,72,5.83,357,Approved,No,East,2024-04-01
+C0139,Male,26,Divorced,Not Graduate,Self-Employed,53919,261875,Personal,60,13.63,820,Approved,No,North,2024-05-04
+C0140,Male,21,Divorced,Graduate,Salaried,93155,289583,Home,24,9.81,603,Approved,No,West,2024-06-03
+C0141,Female,25,Single,Graduate,Self-Employed,91569,385714,Education,72,5.69,414,Rejected,No,North,2024-09-18
+C0142,Male,61,Married,Graduate,Salaried,61328,475165,Personal,12,10.5,509,Approved,No,South,2024-12-24
+C0143,Female,32,Married,Graduate,Salaried,90482,19995,Education,36,9.17,340,Approved,No,North,2024-03-16
+C0144,Female,46,Divorced,Graduate,Self-Employed,44618,28559,Education,24,13.78,472,Rejected,No,East,2024-08-26
+C0145,Female,54,Married,Graduate,Self-Employed,54675,356193,Car,24,7.04,533,Rejected,No,South,2024-09-12
+C0146,Male,34,Divorced,Not Graduate,Salaried,121794,403237,Education,72,13.26,702,Rejected,Yes,West,2024-08-22
+C0147,Male,46,Divorced,Graduate,Self-Employed,38919,103000,Home,12,10.58,338,Approved,No,East,2024-08-28
+C0148,Male,47,Single,Not Graduate,Salaried,24173,157191,Car,48,5.55,418,Approved,No,South,2024-07-02
+C0149,Male,29,Single,Not Graduate,Salaried,129369,449755,Car,24,14.72,634,Approved,No,West,2024-05-30
+C0150,Female,46,Single,Graduate,Self-Employed,46400,493051,Car,48,10.13,635,Approved,No,East,2024-04-07
+C0151,Male,42,Divorced,Graduate,Salaried,70445,306494,Personal,48,7.91,838,Rejected,No,West,2024-02-22
+C0152,Male,50,Single,Graduate,Salaried,90305,444439,Personal,60,9.69,373,Approved,No,North,2024-09-17
+C0153,Male,63,Married,Not Graduate,Self-Employed,57564,30517,Education,12,13.58,490,Approved,Yes,North,2024-05-29
+C0154,Male,37,Married,Graduate,Self-Employed,65814,476869,Car,48,8.05,623,Approved,Yes,West,2024-10-15
+C0155,Male,46,Divorced,Not Graduate,Salaried,99747,420466,Car,12,6.93,446,Approved,No,North,2024-11-15
+C0156,Female,56,Divorced,Graduate,Self-Employed,108791,220558,Home,60,6.29,583,Rejected,No,West,2024-09-15
+C0157,Male,21,Single,Graduate,Self-Employed,47962,481111,Education,12,7.98,512,Approved,No,East,2024-12-25
+C0158,Female,28,Divorced,Not Graduate,Self-Employed,104892,356276,Home,24,12.8,693,Approved,No,South,2024-04-14
+C0159,Male,55,Divorced,Not Graduate,Self-Employed,105842,489282,Education,48,9.72,638,Approved,Yes,West,2024-07-23
+C0160,Female,35,Married,Graduate,Salaried,90533,465014,Education,12,7.27,321,Approved,No,South,2024-05-12
+C0161,Male,42,Married,Not Graduate,Salaried,76184,452415,Personal,36,6.66,404,Approved,No,South,2024-03-30
+C0162,Male,34,Single,Not Graduate,Salaried,102912,326690,Personal,12,8.33,765,Approved,No,West,2024-11-01
+C0163,Female,46,Divorced,Not Graduate,Self-Employed,126416,110686,Home,48,14.4,758,Approved,No,North,2024-05-22
+C0164,Female,48,Divorced,Not Graduate,Self-Employed,123591,93151,Education,60,8.43,731,Rejected,No,East,2024-10-20
+C0165,Female,43,Married,Not Graduate,Self-Employed,30578,270471,Car,60,14.88,520,Rejected,No,South,2024-01-06
+C0166,Male,34,Divorced,Graduate,Self-Employed,38624,125318,Personal,48,9.85,678,Rejected,No,East,2024-01-22
+C0167,Female,44,Married,Graduate,Self-Employed,136164,427984,Car,24,6.79,521,Rejected,No,South,2024-05-26
+C0168,Male,22,Single,Not Graduate,Self-Employed,59194,200490,Home,24,13.91,557,Approved,No,West,2024-08-19
+C0169,Male,46,Married,Graduate,Self-Employed,129903,492602,Personal,60,9.6,666,Approved,Yes,North,2024-11-20
+C0170,Female,34,Divorced,Graduate,Salaried,20389,178860,Personal,60,12.1,648,Approved,No,East,2024-10-30
+C0171,Female,27,Single,Not Graduate,Salaried,119303,120945,Education,48,14.84,524,Rejected,No,South,2024-07-18
+C0172,Male,23,Married,Graduate,Self-Employed,131116,218456,Home,24,5.5,535,Rejected,No,West,2024-04-11
+C0173,Male,43,Married,Not Graduate,Self-Employed,133903,313974,Education,60,5.97,482,Rejected,No,West,2024-10-22
+C0174,Female,63,Single,Not Graduate,Self-Employed,87391,57446,Personal,24,12.2,743,Approved,Yes,South,2024-06-14
+C0175,Female,38,Single,Graduate,Salaried,126429,413376,Home,60,7.82,305,Rejected,No,South,2024-01-26
+C0176,Female,58,Married,Not Graduate,Salaried,33794,192655,Personal,12,6.84,535,Approved,No,South,2024-08-31
+C0177,Male,55,Divorced,Not Graduate,Self-Employed,78002,432214,Home,36,5.39,426,Approved,No,North,2024-12-10
+C0178,Male,35,Married,Not Graduate,Self-Employed,55531,425446,Personal,72,5.22,403,Approved,No,South,2024-09-11
+C0179,Male,45,Single,Not Graduate,Salaried,72815,145148,Car,12,12.74,779,Approved,No,South,2024-12-19
+C0180,Male,57,Married,Not Graduate,Salaried,24986,74341,Car,72,6.34,454,Approved,No,North,2024-06-04
+C0181,Male,48,Single,Graduate,Salaried,52298,36085,Education,60,9.68,556,Approved,Yes,West,2024-02-22
+C0182,Male,30,Single,Graduate,Salaried,21481,322715,Car,36,11.06,534,Approved,No,South,2024-10-26
+C0183,Female,59,Divorced,Not Graduate,Self-Employed,76408,412931,Personal,36,9.28,799,Approved,No,East,2024-06-26
+C0184,Male,37,Single,Not Graduate,Salaried,89267,395452,Personal,60,5.27,588,Rejected,No,West,2024-07-27
+C0185,Male,59,Single,Graduate,Salaried,141950,10750,Car,60,12.84,809,Approved,No,East,2024-03-20
+C0186,Male,42,Divorced,Not Graduate,Self-Employed,36835,381075,Education,24,5.11,597,Approved,No,South,2024-03-05
+C0187,Female,46,Single,Graduate,Salaried,145355,345912,Car,60,12.62,436,Rejected,No,North,2024-09-23
+C0188,Male,64,Divorced,Not Graduate,Salaried,47798,40903,Home,48,13.93,675,Rejected,No,North,2024-07-12
+C0189,Male,45,Divorced,Not Graduate,Salaried,111649,208561,Home,60,9.33,386,Approved,Yes,North,2024-04-26
+C0190,Female,37,Single,Not Graduate,Self-Employed,84887,430309,Home,48,10.36,718,Approved,No,South,2024-11-04
+C0191,Male,33,Single,Not Graduate,Salaried,39477,96036,Car,60,9.77,498,Approved,No,South,2024-04-05
+C0192,Male,40,Married,Not Graduate,Self-Employed,37266,92954,Car,24,8.89,762,Approved,No,East,2024-12-20
+C0193,Male,45,Divorced,Not Graduate,Self-Employed,106328,432530,Car,48,13.87,736,Approved,No,North,2024-08-21
+C0194,Male,24,Married,Not Graduate,Salaried,105988,446441,Home,12,13.94,609,Rejected,No,South,2024-03-18
+C0195,Male,30,Single,Graduate,Salaried,147815,486201,Education,48,8.36,580,Approved,No,West,2024-04-25
+C0196,Female,23,Married,Graduate,Salaried,63526,350158,Personal,24,11.15,622,Rejected,No,South,2024-03-02
+C0197,Female,61,Divorced,Graduate,Salaried,137965,433395,Car,72,14.27,451,Rejected,No,South,2024-09-21
+C0198,Female,38,Married,Not Graduate,Self-Employed,134615,122305,Education,48,14.62,601,Rejected,No,West,2024-01-28
+C0199,Male,56,Divorced,Not Graduate,Salaried,126870,423554,Personal,60,10.09,577,Approved,Yes,North,2024-06-05
+C0200,Male,42,Single,Not Graduate,Salaried,147426,490651,Personal,60,9.53,307,Rejected,No,West,2024-11-29
+C0201,Male,54,Single,Not Graduate,Salaried,31889,205753,Personal,72,7.79,534,Approved,No,North,2024-08-29
+C0202,Female,28,Divorced,Not Graduate,Self-Employed,44335,37101,Education,24,14.59,601,Approved,No,West,2024-09-10
+C0203,Male,60,Single,Not Graduate,Salaried,31254,7775,Education,36,6.43,337,Approved,No,East,2024-11-22
+C0204,Male,64,Single,Not Graduate,Salaried,106610,116497,Home,60,10.8,435,Approved,No,North,2024-04-22
+C0205,Female,39,Single,Graduate,Self-Employed,31442,495399,Education,12,7.83,720,Rejected,No,South,2024-01-09
+C0206,Male,62,Single,Not Graduate,Self-Employed,66289,50619,Education,24,7.79,518,Approved,No,East,2024-05-01
+C0207,Female,61,Divorced,Graduate,Salaried,73747,444054,Education,48,9.05,647,Approved,Yes,North,2024-06-17
+C0208,Female,57,Married,Graduate,Salaried,57327,257388,Personal,48,14.99,845,Approved,No,North,2024-07-24
+C0209,Female,26,Married,Not Graduate,Salaried,36199,417755,Car,12,5.55,378,Approved,No,North,2024-01-10
+C0210,Male,46,Single,Not Graduate,Salaried,92827,238346,Home,60,10.79,572,Approved,Yes,West,2024-07-22
+C0211,Male,54,Married,Graduate,Salaried,126464,324268,Car,24,5.83,460,Rejected,No,North,2024-02-21
+C0212,Male,26,Married,Graduate,Self-Employed,20112,70149,Car,12,6.55,607,Approved,Yes,South,2024-08-07
+C0213,Male,57,Single,Not Graduate,Self-Employed,107051,31616,Education,60,9.4,673,Approved,No,North,2024-09-17
+C0214,Male,53,Single,Not Graduate,Salaried,39581,477871,Home,24,10.1,308,Approved,No,South,2024-11-07
+C0215,Male,42,Married,Graduate,Salaried,134228,226767,Car,48,7.59,743,Approved,No,South,2024-07-20
+C0216,Male,41,Divorced,Not Graduate,Self-Employed,79722,190639,Car,24,8.16,412,Approved,No,South,2024-02-19
+C0217,Female,26,Single,Not Graduate,Salaried,112036,173171,Home,72,5.87,504,Approved,No,East,2024-07-29
+C0218,Male,26,Divorced,Not Graduate,Salaried,117562,211903,Education,36,8.03,704,Rejected,Yes,South,2024-10-19
+C0219,Female,24,Married,Graduate,Salaried,36523,236318,Car,24,14.67,496,Approved,Yes,West,2024-08-28
+C0220,Male,50,Single,Graduate,Salaried,86960,328943,Personal,36,14.45,414,Approved,No,North,2024-06-29
+C0221,Male,31,Divorced,Graduate,Salaried,137637,357365,Car,24,8.35,420,Approved,No,West,2024-08-19
+C0222,Male,50,Single,Not Graduate,Self-Employed,39552,382023,Personal,36,10.71,364,Rejected,No,East,2024-07-08
+C0223,Female,51,Married,Not Graduate,Salaried,143396,292623,Education,72,14.1,575,Approved,No,North,2024-12-12
+C0224,Female,44,Divorced,Graduate,Salaried,30808,444388,Car,48,5.06,538,Approved,No,South,2024-01-31
+C0225,Female,29,Married,Graduate,Salaried,124347,366309,Home,60,13.11,601,Rejected,No,North,2024-07-24
+C0226,Female,23,Married,Graduate,Self-Employed,92525,60863,Home,36,14.48,691,Approved,Yes,East,2024-09-27
+C0227,Male,51,Single,Not Graduate,Self-Employed,43620,178115,Car,72,5.91,821,Approved,No,East,2024-01-04
+C0228,Female,60,Divorced,Graduate,Self-Employed,124565,349713,Education,36,6.61,668,Approved,No,West,2024-05-31
+C0229,Male,57,Married,Graduate,Self-Employed,20887,413624,Education,48,14.61,532,Approved,No,North,2024-11-28
+C0230,Male,56,Married,Not Graduate,Salaried,51802,258347,Home,36,10.38,494,Approved,No,North,2024-10-18
+C0231,Female,44,Divorced,Not Graduate,Self-Employed,105024,194052,Car,72,5.14,311,Approved,No,North,2024-02-06
+C0232,Female,51,Married,Not Graduate,Salaried,115549,481172,Education,72,7.58,476,Approved,No,West,2024-08-18
+C0233,Female,26,Married,Graduate,Salaried,134737,283495,Home,12,9.5,516,Approved,No,East,2024-10-21
+C0234,Female,22,Divorced,Not Graduate,Self-Employed,138639,140203,Personal,48,11.93,310,Approved,Yes,South,2024-02-14
+C0235,Female,40,Divorced,Not Graduate,Self-Employed,138248,252908,Car,12,12.33,745,Rejected,Yes,North,2024-10-13
+C0236,Female,48,Divorced,Graduate,Self-Employed,101938,311969,Personal,48,14.95,463,Rejected,No,West,2024-04-08
+C0237,Female,31,Divorced,Not Graduate,Self-Employed,106741,278493,Personal,36,7.88,352,Rejected,No,West,2024-03-15
+C0238,Female,24,Single,Graduate,Self-Employed,141028,197003,Education,72,10.38,517,Approved,No,South,2024-03-30
+C0239,Male,35,Divorced,Graduate,Salaried,142746,311398,Education,12,10.33,659,Approved,Yes,East,2024-04-10
+C0240,Female,26,Single,Not Graduate,Self-Employed,46049,305369,Education,36,9.06,684,Approved,No,North,2024-10-01
+C0241,Female,50,Single,Not Graduate,Self-Employed,97789,279597,Car,72,6.69,355,Approved,No,North,2024-05-12
+C0242,Male,58,Single,Not Graduate,Self-Employed,104526,154886,Personal,48,14.77,417,Rejected,No,West,2024-08-21
+C0243,Female,22,Married,Not Graduate,Salaried,27846,154335,Car,72,13.53,552,Approved,No,East,2024-07-10
+C0244,Male,35,Single,Not Graduate,Self-Employed,110563,82694,Education,36,9.98,479,Approved,No,North,2024-01-08
+C0245,Male,31,Single,Not Graduate,Salaried,124736,20735,Personal,12,11.03,714,Approved,Yes,South,2024-02-14
+C0246,Female,28,Married,Graduate,Self-Employed,66220,414046,Car,12,7.27,534,Approved,No,East,2024-01-14
+C0247,Male,46,Married,Graduate,Self-Employed,66163,315037,Car,72,10.44,379,Approved,No,East,2024-07-10
+C0248,Male,64,Married,Not Graduate,Salaried,23765,180745,Home,36,11.95,321,Approved,No,West,2024-08-28
+C0249,Male,25,Divorced,Graduate,Self-Employed,137126,394150,Car,24,10.15,776,Approved,No,West,2024-11-08
+C0250,Male,26,Married,Not Graduate,Salaried,101486,225534,Education,48,14.9,739,Rejected,No,North,2024-09-17
+C0251,Female,46,Married,Graduate,Salaried,65270,50066,Car,48,11.11,392,Approved,Yes,West,2024-01-29
+C0252,Male,24,Single,Graduate,Salaried,95277,236387,Personal,36,8.71,491,Rejected,No,East,2024-10-11
+C0253,Female,39,Married,Graduate,Self-Employed,108278,139445,Car,24,12.72,402,Rejected,No,North,2024-09-10
+C0254,Male,40,Divorced,Not Graduate,Self-Employed,146354,408551,Home,12,6.7,695,Approved,No,North,2024-04-29
+C0255,Male,53,Married,Graduate,Self-Employed,110239,421957,Personal,60,8.85,306,Rejected,No,East,2024-11-05
+C0256,Male,40,Divorced,Not Graduate,Salaried,124245,277836,Personal,60,8.47,530,Approved,No,North,2024-04-24
+C0257,Male,32,Married,Graduate,Self-Employed,142332,445511,Home,36,9.32,539,Rejected,No,South,2024-11-22
+C0258,Female,21,Married,Graduate,Salaried,123159,50541,Education,24,12.82,389,Approved,No,South,2024-03-24
+C0259,Female,46,Married,Graduate,Self-Employed,42931,170129,Personal,24,9.84,531,Approved,Yes,North,2024-10-25
+C0260,Male,34,Married,Graduate,Salaried,109116,71983,Education,48,12.94,756,Approved,No,West,2024-08-26
+C0261,Male,58,Divorced,Graduate,Salaried,140599,155655,Personal,12,10.76,532,Approved,No,South,2024-06-25
+C0262,Female,57,Divorced,Not Graduate,Salaried,75633,158837,Personal,72,8.42,653,Rejected,No,North,2024-04-24
+C0263,Male,31,Single,Not Graduate,Self-Employed,100702,195359,Education,24,13.1,632,Approved,No,South,2024-11-12
+C0264,Male,56,Divorced,Graduate,Salaried,71913,422122,Personal,72,7.38,738,Approved,No,West,2024-01-26
+C0265,Male,33,Married,Graduate,Salaried,139144,387891,Education,60,7.24,674,Approved,No,East,2024-02-14
+C0266,Female,63,Single,Graduate,Salaried,114776,352247,Home,72,10.05,591,Rejected,No,North,2024-11-03
+C0267,Female,23,Single,Graduate,Salaried,45991,215747,Education,12,7.61,644,Approved,Yes,North,2024-08-16
+C0268,Female,53,Single,Not Graduate,Salaried,141049,182597,Home,12,5.09,727,Approved,No,North,2024-05-29
+C0269,Male,26,Married,Graduate,Salaried,74845,174302,Personal,72,11.48,429,Approved,No,North,2024-06-25
+C0270,Male,30,Divorced,Not Graduate,Self-Employed,124092,417736,Education,36,10.11,440,Rejected,No,North,2024-09-24
+C0271,Female,25,Married,Graduate,Self-Employed,118505,483454,Personal,24,9.46,714,Approved,Yes,North,2024-10-10
+C0272,Female,43,Single,Not Graduate,Salaried,75312,450150,Education,36,14.67,392,Approved,No,West,2024-06-09
+C0273,Female,30,Married,Graduate,Self-Employed,30561,292710,Home,72,10.71,583,Approved,Yes,East,2024-12-06
+C0274,Female,64,Married,Graduate,Self-Employed,36901,340337,Home,24,13.63,522,Rejected,No,West,2024-01-31
+C0275,Male,22,Divorced,Not Graduate,Salaried,126041,428350,Education,48,6.39,762,Approved,No,West,2024-07-28
+C0276,Female,33,Divorced,Graduate,Salaried,115556,408561,Home,36,10.69,844,Approved,No,East,2024-05-20
+C0277,Male,60,Single,Graduate,Salaried,82875,257084,Personal,36,13.68,575,Approved,No,West,2024-09-27
+C0278,Female,22,Married,Graduate,Self-Employed,45917,126015,Personal,72,10.83,439,Rejected,No,South,2024-08-25
+C0279,Male,40,Married,Not Graduate,Salaried,82120,177257,Car,60,12.18,656,Rejected,No,West,2024-09-14
+C0280,Female,21,Divorced,Graduate,Self-Employed,21988,251536,Home,72,8.72,322,Approved,No,North,2024-11-22
+C0281,Female,57,Married,Graduate,Salaried,133745,229021,Personal,36,5.92,569,Approved,No,South,2024-02-03
+C0282,Female,29,Married,Not Graduate,Self-Employed,130041,135956,Education,24,9.58,632,Approved,No,South,2024-01-03
+C0283,Female,37,Married,Not Graduate,Salaried,148467,75744,Home,60,8.94,384,Approved,No,East,2024-01-25
+C0284,Male,29,Divorced,Not Graduate,Salaried,147400,300599,Personal,72,13.67,330,Approved,No,West,2024-01-08
+C0285,Female,31,Single,Graduate,Self-Employed,34256,426234,Home,72,7.44,539,Approved,No,West,2024-01-27
+C0286,Male,35,Single,Graduate,Self-Employed,138490,321363,Education,36,14.67,662,Approved,No,South,2024-12-15
+C0287,Male,44,Married,Graduate,Self-Employed,107728,313135,Personal,36,14.58,688,Rejected,No,West,2024-11-07
+C0288,Male,58,Single,Not Graduate,Self-Employed,146155,78616,Car,48,7.48,598,Approved,No,West,2024-12-19
+C0289,Male,55,Divorced,Graduate,Self-Employed,48230,92438,Car,72,8.48,670,Approved,No,East,2024-10-11
+C0290,Female,50,Divorced,Graduate,Self-Employed,125466,121841,Home,36,13.96,398,Approved,No,South,2024-06-20
+C0291,Male,51,Single,Not Graduate,Salaried,79778,145558,Education,12,14.67,346,Approved,No,North,2024-04-29
+C0292,Male,25,Single,Not Graduate,Self-Employed,65833,174934,Personal,60,9.43,721,Approved,No,South,2024-01-05
+C0293,Male,64,Married,Not Graduate,Salaried,42625,257734,Education,12,8.21,779,Approved,No,East,2024-05-10
+C0294,Female,34,Single,Not Graduate,Salaried,52088,63870,Personal,60,10.26,361,Approved,Yes,East,2024-05-15
+C0295,Female,31,Married,Not Graduate,Self-Employed,99650,91694,Home,72,11.88,408,Rejected,No,East,2024-04-29
+C0296,Female,29,Married,Graduate,Salaried,61167,242068,Personal,48,7.73,848,Rejected,No,West,2024-10-20
+C0297,Female,54,Divorced,Not Graduate,Self-Employed,123937,311000,Education,36,12.36,418,Approved,No,South,2024-05-08
+C0298,Male,32,Divorced,Graduate,Self-Employed,91291,106407,Education,36,5.52,681,Approved,Yes,West,2024-03-23
+C0299,Male,55,Divorced,Graduate,Salaried,85303,498960,Home,36,5.49,691,Approved,No,West,2024-02-25
+C0300,Female,55,Divorced,Not Graduate,Salaried,96361,484271,Education,72,8.86,351,Approved,No,South,2024-04-09
+C0301,Male,21,Single,Not Graduate,Self-Employed,108229,36379,Personal,60,8.53,588,Approved,No,East,2024-06-11
+C0302,Male,60,Divorced,Not Graduate,Self-Employed,24117,331873,Home,36,8.16,636,Rejected,No,North,2024-06-22
+C0303,Male,42,Single,Graduate,Salaried,110265,426594,Personal,12,9.91,503,Rejected,No,North,2024-05-30
+C0304,Female,49,Divorced,Not Graduate,Salaried,148938,241500,Education,36,8.21,537,Rejected,No,South,2024-07-11
+C0305,Female,28,Single,Not Graduate,Salaried,117718,59353,Home,72,6.92,681,Approved,Yes,South,2024-03-31
+C0306,Male,31,Married,Not Graduate,Salaried,80710,186068,Personal,48,8.09,435,Rejected,No,East,2024-11-09
+C0307,Female,61,Single,Not Graduate,Self-Employed,114426,281175,Education,12,14.75,706,Rejected,No,South,2024-12-27
+C0308,Female,57,Single,Not Graduate,Self-Employed,114876,216144,Education,36,9.11,807,Approved,Yes,South,2024-07-18
+C0309,Female,34,Divorced,Graduate,Self-Employed,87054,70982,Car,36,9.45,661,Approved,No,East,2024-02-18
+C0310,Female,50,Single,Graduate,Self-Employed,50949,41683,Education,24,10.77,680,Rejected,No,East,2024-07-21
+C0311,Female,55,Married,Graduate,Salaried,42547,119091,Personal,60,14.83,553,Approved,No,West,2024-02-27
+C0312,Male,41,Married,Not Graduate,Salaried,101882,122797,Home,12,7.42,776,Approved,No,South,2024-11-16
+C0313,Female,57,Divorced,Not Graduate,Self-Employed,88136,415834,Car,24,11.81,413,Approved,No,North,2024-10-18
+C0314,Male,25,Married,Not Graduate,Self-Employed,131541,11587,Education,48,12.16,319,Approved,No,South,2024-03-10
+C0315,Male,39,Single,Graduate,Self-Employed,136883,329934,Education,60,11.07,827,Approved,No,North,2024-11-30
+C0316,Female,34,Married,Not Graduate,Self-Employed,84619,298624,Education,12,5.89,444,Rejected,Yes,North,2024-09-02
+C0317,Male,46,Divorced,Not Graduate,Self-Employed,81842,234602,Personal,36,11.77,507,Approved,No,North,2024-12-08
+C0318,Male,24,Single,Not Graduate,Self-Employed,114803,156599,Car,12,5.64,830,Approved,No,West,2024-06-17
+C0319,Male,45,Divorced,Graduate,Self-Employed,121858,290713,Personal,36,10.96,675,Approved,No,East,2024-01-10
+C0320,Female,62,Single,Not Graduate,Self-Employed,46990,278295,Car,60,12.4,803,Approved,No,East,2024-05-24
+C0321,Female,45,Married,Graduate,Self-Employed,36193,469310,Home,36,7.11,465,Approved,No,West,2024-06-04
+C0322,Male,38,Divorced,Not Graduate,Salaried,50109,195246,Personal,48,13.42,849,Approved,No,East,2024-06-29
+C0323,Female,60,Divorced,Graduate,Self-Employed,39233,49739,Personal,72,5.3,480,Approved,No,West,2024-02-22
+C0324,Female,28,Single,Graduate,Salaried,133557,37954,Home,36,13.44,743,Approved,No,South,2024-05-08
+C0325,Female,59,Divorced,Graduate,Salaried,101730,248935,Car,48,9.6,631,Approved,No,West,2024-11-16
+C0326,Female,60,Single,Not Graduate,Self-Employed,148133,114373,Education,72,7.18,802,Approved,No,East,2024-01-28
+C0327,Male,34,Single,Not Graduate,Self-Employed,54510,433519,Home,60,6.34,378,Approved,No,East,2024-05-06
+C0328,Male,52,Single,Graduate,Salaried,21306,39700,Education,60,14.53,695,Approved,No,South,2024-09-30
+C0329,Female,58,Single,Graduate,Salaried,23849,491252,Education,12,5.73,402,Rejected,No,West,2024-06-14
+C0330,Female,53,Married,Not Graduate,Self-Employed,32360,128728,Home,48,6.99,701,Approved,No,South,2024-12-13
+C0331,Male,43,Single,Not Graduate,Salaried,131072,465784,Car,48,8.48,523,Approved,No,North,2024-05-14
+C0332,Male,35,Divorced,Graduate,Self-Employed,142207,333932,Education,24,11.2,817,Approved,No,West,2024-06-09
+C0333,Female,53,Married,Not Graduate,Self-Employed,114767,76045,Home,24,10.45,535,Approved,No,South,2024-04-23
+C0334,Male,45,Divorced,Not Graduate,Self-Employed,65800,436058,Personal,72,6.26,726,Rejected,No,South,2024-02-18
+C0335,Female,37,Married,Not Graduate,Salaried,148442,149972,Personal,72,7.9,415,Approved,No,East,2024-06-10
+C0336,Female,53,Single,Not Graduate,Salaried,56963,395136,Personal,24,7.39,462,Approved,Yes,West,2024-09-14
+C0337,Male,22,Married,Graduate,Self-Employed,74330,347203,Home,72,7.14,525,Approved,No,North,2024-10-08
+C0338,Male,34,Married,Not Graduate,Salaried,71707,6881,Personal,36,9.11,529,Approved,Yes,North,2024-02-25
+C0339,Female,60,Divorced,Not Graduate,Salaried,38689,431253,Education,24,12.04,481,Rejected,No,West,2024-03-28
+C0340,Female,60,Divorced,Graduate,Salaried,49084,399846,Personal,48,7.17,548,Approved,No,West,2024-05-26
+C0341,Male,59,Single,Graduate,Salaried,60387,287933,Personal,36,8.67,617,Approved,No,South,2024-12-13
+C0342,Female,26,Married,Not Graduate,Salaried,94816,393227,Education,72,8.91,509,Approved,No,East,2024-10-19
+C0343,Male,26,Married,Not Graduate,Salaried,22642,93059,Personal,60,14.76,691,Approved,No,East,2024-06-29
+C0344,Female,23,Married,Not Graduate,Salaried,62137,219566,Education,12,14.55,395,Rejected,No,East,2024-10-16
+C0345,Male,27,Single,Not Graduate,Self-Employed,99832,313295,Personal,24,13.0,385,Approved,No,West,2024-07-19
+C0346,Male,28,Single,Graduate,Salaried,75561,447136,Education,60,7.42,714,Approved,No,East,2024-07-03
+C0347,Male,62,Single,Graduate,Salaried,82260,114388,Personal,72,5.68,693,Approved,No,South,2024-09-28
+C0348,Female,35,Single,Graduate,Salaried,35438,203303,Education,48,8.17,800,Approved,No,West,2024-10-14
+C0349,Female,49,Single,Not Graduate,Salaried,68442,478573,Home,12,7.67,432,Approved,No,West,2024-11-07
+C0350,Male,53,Divorced,Not Graduate,Salaried,123061,270406,Education,60,10.06,613,Approved,No,East,2024-05-25
+C0351,Female,50,Married,Not Graduate,Salaried,22994,334125,Personal,12,12.78,520,Approved,No,North,2024-04-17
+C0352,Male,59,Married,Not Graduate,Salaried,143439,388095,Personal,24,13.58,737,Approved,No,North,2024-12-15
+C0353,Male,47,Married,Graduate,Salaried,145844,390243,Car,72,13.45,345,Approved,Yes,South,2024-12-24
+C0354,Female,56,Married,Graduate,Self-Employed,133530,86972,Education,48,8.6,491,Rejected,No,East,2024-01-11
+C0355,Female,49,Married,Not Graduate,Salaried,119575,342629,Home,72,11.87,819,Approved,No,East,2024-09-23
+C0356,Male,58,Married,Graduate,Salaried,21813,59722,Education,12,8.13,678,Approved,No,West,2024-07-31
+C0357,Female,53,Married,Not Graduate,Salaried,113027,356643,Education,60,5.61,633,Approved,No,West,2024-06-12
+C0358,Female,57,Married,Not Graduate,Salaried,143489,186890,Home,24,12.02,338,Approved,No,East,2024-02-22
+C0359,Male,47,Divorced,Graduate,Self-Employed,104381,428148,Education,24,5.1,592,Approved,No,West,2024-09-09
+C0360,Male,53,Married,Not Graduate,Self-Employed,138808,274045,Home,72,9.09,461,Rejected,No,East,2024-12-14
+C0361,Female,24,Divorced,Not Graduate,Self-Employed,75276,122473,Home,60,8.29,630,Approved,Yes,South,2024-02-06
+C0362,Male,42,Single,Graduate,Self-Employed,61243,497239,Education,60,11.93,403,Approved,Yes,West,2024-07-26
+C0363,Male,22,Married,Not Graduate,Self-Employed,82912,275741,Education,12,12.66,460,Approved,No,East,2024-11-25
+C0364,Female,30,Single,Not Graduate,Self-Employed,80272,396775,Personal,72,8.04,353,Approved,No,West,2024-11-07
+C0365,Male,25,Single,Graduate,Self-Employed,122700,331053,Personal,72,13.12,333,Approved,No,South,2024-09-18
+C0366,Male,30,Single,Not Graduate,Self-Employed,62051,339535,Car,36,7.94,541,Rejected,Yes,West,2024-01-04
+C0367,Female,53,Divorced,Graduate,Self-Employed,98854,220286,Car,72,9.46,412,Approved,No,East,2024-11-01
+C0368,Female,58,Single,Not Graduate,Self-Employed,102736,406479,Education,24,12.27,617,Approved,No,West,2024-11-11
+C0369,Male,33,Single,Graduate,Self-Employed,141992,330437,Home,12,11.93,322,Approved,No,West,2024-04-03
+C0370,Male,51,Single,Graduate,Self-Employed,142019,248896,Car,60,14.87,417,Approved,Yes,East,2024-02-01
+C0371,Female,56,Married,Graduate,Self-Employed,85618,161877,Education,72,7.25,511,Approved,Yes,North,2024-07-22
+C0372,Female,44,Married,Not Graduate,Self-Employed,21920,489895,Car,12,11.62,717,Approved,No,West,2024-01-25
+C0373,Female,35,Divorced,Graduate,Self-Employed,126121,16874,Home,72,11.1,412,Approved,Yes,West,2024-02-27
+C0374,Female,49,Divorced,Graduate,Self-Employed,97219,229137,Education,60,14.15,343,Approved,No,South,2024-03-09
+C0375,Male,28,Married,Graduate,Salaried,96872,353546,Home,48,6.56,427,Approved,No,North,2024-06-07
+C0376,Female,25,Divorced,Graduate,Self-Employed,101132,281223,Education,60,12.52,457,Approved,Yes,South,2024-11-03
+C0377,Female,49,Married,Graduate,Salaried,22093,448066,Car,60,10.68,693,Approved,No,East,2024-12-28
+C0378,Male,24,Single,Not Graduate,Self-Employed,32905,339923,Personal,60,7.75,811,Approved,No,East,2024-10-23
+C0379,Female,32,Single,Not Graduate,Self-Employed,141759,100408,Car,72,9.74,344,Approved,Yes,South,2024-09-25
+C0380,Male,22,Divorced,Not Graduate,Salaried,44351,407234,Car,36,8.34,407,Approved,No,West,2024-07-20
+C0381,Female,47,Married,Not Graduate,Self-Employed,50981,125606,Personal,60,10.79,518,Approved,No,North,2024-07-22
+C0382,Female,51,Married,Not Graduate,Salaried,93903,447716,Personal,24,13.89,742,Rejected,No,South,2024-07-27
+C0383,Female,56,Divorced,Not Graduate,Salaried,90821,125062,Education,24,10.69,614,Approved,No,South,2024-02-28
+C0384,Male,56,Married,Not Graduate,Salaried,129200,17100,Education,12,11.32,476,Approved,Yes,East,2024-04-19
+C0385,Male,46,Single,Graduate,Self-Employed,123241,324165,Home,36,10.19,527,Approved,No,West,2024-02-01
+C0386,Female,63,Divorced,Not Graduate,Self-Employed,102289,155872,Home,12,5.51,566,Approved,No,North,2024-03-12
+C0387,Male,47,Divorced,Graduate,Self-Employed,136506,395270,Car,24,7.33,678,Approved,No,South,2024-02-19
+C0388,Male,25,Married,Graduate,Salaried,104021,199472,Personal,24,9.92,788,Approved,No,North,2024-10-10
+C0389,Male,40,Divorced,Not Graduate,Salaried,98513,359590,Home,48,8.1,589,Approved,No,North,2024-01-23
+C0390,Male,31,Married,Graduate,Self-Employed,39874,296581,Car,60,6.82,656,Approved,No,South,2024-04-09
+C0391,Male,30,Married,Graduate,Self-Employed,70931,239196,Personal,24,10.04,503,Approved,No,North,2024-08-01
+C0392,Male,60,Married,Graduate,Self-Employed,27674,212609,Education,72,8.23,512,Rejected,No,East,2024-02-11
+C0393,Female,58,Married,Graduate,Self-Employed,70516,444891,Car,72,7.58,622,Approved,No,West,2024-02-20
+C0394,Female,26,Married,Not Graduate,Self-Employed,141982,156014,Education,12,9.64,480,Approved,No,West,2024-10-14
+C0395,Male,28,Divorced,Not Graduate,Salaried,148408,288006,Home,12,6.33,798,Approved,Yes,West,2024-12-27
+C0396,Female,43,Single,Not Graduate,Salaried,114574,278813,Home,60,14.28,619,Approved,No,East,2024-03-21
+C0397,Female,46,Single,Not Graduate,Salaried,80686,388363,Personal,60,13.68,382,Approved,No,East,2024-03-01
+C0398,Female,63,Divorced,Not Graduate,Self-Employed,114851,189844,Car,48,12.08,602,Approved,Yes,East,2024-09-06
+C0399,Female,32,Divorced,Not Graduate,Salaried,89212,283060,Education,36,6.06,561,Approved,No,West,2024-09-12
+C0400,Male,46,Single,Not Graduate,Salaried,22426,278022,Personal,12,12.76,499,Approved,No,North,2024-02-25
+C0401,Female,33,Single,Not Graduate,Salaried,142952,270129,Home,60,13.08,539,Rejected,No,East,2024-05-03
+C0402,Female,60,Single,Not Graduate,Salaried,110009,496121,Home,12,12.68,594,Rejected,Yes,South,2024-11-21
+C0403,Male,38,Single,Not Graduate,Salaried,88498,209720,Car,60,6.14,811,Approved,No,East,2024-01-15
+C0404,Male,45,Single,Graduate,Self-Employed,49943,46235,Education,24,11.44,695,Approved,No,South,2024-08-08
+C0405,Female,53,Married,Not Graduate,Salaried,86395,286075,Car,12,13.34,437,Approved,No,West,2024-10-28
+C0406,Female,60,Divorced,Graduate,Self-Employed,64816,97876,Education,24,10.77,428,Approved,No,South,2024-11-12
+C0407,Female,63,Married,Graduate,Self-Employed,24138,5336,Education,12,11.46,348,Approved,No,East,2024-01-26
+C0408,Female,32,Single,Graduate,Self-Employed,120728,310077,Car,36,9.58,592,Approved,No,East,2024-07-01
+C0409,Female,64,Single,Graduate,Self-Employed,111176,483115,Personal,48,10.29,835,Rejected,No,North,2024-07-25
+C0410,Female,56,Single,Not Graduate,Self-Employed,95945,312680,Car,72,5.34,610,Approved,No,West,2024-09-01
+C0411,Male,24,Married,Graduate,Salaried,24017,74504,Car,72,11.39,836,Approved,No,South,2024-09-11
+C0412,Female,25,Married,Not Graduate,Salaried,30451,104214,Home,72,5.81,533,Approved,No,West,2024-08-24
+C0413,Female,57,Single,Not Graduate,Self-Employed,82956,187220,Home,24,9.35,508,Rejected,No,East,2024-11-10
+C0414,Male,28,Married,Graduate,Self-Employed,113863,118936,Car,60,7.93,393,Approved,No,North,2024-11-23
+C0415,Male,62,Married,Not Graduate,Self-Employed,30278,21279,Car,72,10.45,626,Approved,No,East,2024-09-12
+C0416,Male,48,Single,Graduate,Salaried,110480,204737,Home,36,6.33,524,Approved,Yes,East,2024-10-27
+C0417,Male,51,Married,Graduate,Self-Employed,63764,108751,Education,72,11.92,310,Rejected,No,East,2024-08-15
+C0418,Female,29,Divorced,Not Graduate,Salaried,143030,371577,Car,12,12.95,628,Approved,No,South,2024-10-09
+C0419,Female,49,Divorced,Not Graduate,Self-Employed,21134,76386,Personal,24,6.63,311,Rejected,No,East,2024-11-15
+C0420,Female,34,Divorced,Graduate,Salaried,82943,91124,Personal,12,6.04,334,Approved,No,West,2024-06-04
+C0421,Female,60,Divorced,Not Graduate,Self-Employed,115667,372894,Personal,12,6.46,746,Approved,No,West,2024-01-29
+C0422,Female,61,Single,Not Graduate,Salaried,74318,344629,Car,12,13.77,751,Approved,No,North,2024-02-12
+C0423,Female,42,Single,Not Graduate,Self-Employed,123423,341199,Education,48,10.28,519,Approved,Yes,West,2024-04-28
+C0424,Male,31,Single,Graduate,Salaried,123998,96911,Education,48,9.67,740,Approved,No,East,2024-02-26
+C0425,Female,43,Divorced,Graduate,Salaried,80128,365762,Home,60,6.07,834,Rejected,No,East,2024-08-27
+C0426,Male,21,Divorced,Not Graduate,Salaried,108056,475489,Car,24,11.5,528,Approved,No,West,2024-01-18
+C0427,Male,57,Married,Not Graduate,Salaried,41869,202742,Education,36,13.68,643,Approved,Yes,North,2024-06-06
+C0428,Female,41,Married,Not Graduate,Salaried,122468,474690,Car,36,13.28,379,Approved,No,North,2024-10-06
+C0429,Male,46,Divorced,Not Graduate,Salaried,137034,452244,Home,36,11.26,652,Approved,No,West,2024-07-20
+C0430,Female,56,Divorced,Not Graduate,Salaried,25039,226094,Home,12,5.75,695,Approved,No,South,2024-05-29
+C0431,Male,43,Divorced,Graduate,Self-Employed,41281,381036,Home,48,6.12,589,Approved,No,South,2024-01-12
+C0432,Female,21,Divorced,Not Graduate,Self-Employed,132935,489848,Personal,24,5.49,754,Approved,No,South,2024-11-05
+C0433,Male,60,Married,Graduate,Self-Employed,30442,242723,Car,12,7.57,427,Approved,Yes,South,2024-12-02
+C0434,Female,35,Divorced,Not Graduate,Self-Employed,93788,338272,Home,48,6.36,842,Rejected,No,West,2024-06-05
+C0435,Female,41,Married,Graduate,Self-Employed,139729,416324,Car,48,7.6,658,Approved,No,North,2024-03-09
+C0436,Female,29,Divorced,Not Graduate,Salaried,47586,319639,Personal,72,8.85,826,Rejected,No,East,2024-11-14
+C0437,Female,29,Divorced,Graduate,Salaried,73053,87806,Personal,72,14.43,612,Approved,No,East,2024-01-31
+C0438,Female,30,Divorced,Not Graduate,Salaried,70489,360329,Home,24,11.1,374,Approved,Yes,West,2024-02-22
+C0439,Male,46,Married,Graduate,Salaried,103104,212605,Home,24,13.35,845,Approved,No,East,2024-05-13
+C0440,Male,61,Married,Graduate,Salaried,106346,235097,Education,24,12.1,495,Approved,No,South,2024-11-20
+C0441,Male,55,Single,Graduate,Self-Employed,87087,455046,Car,12,6.13,328,Rejected,No,North,2024-07-17
+C0442,Female,45,Divorced,Graduate,Self-Employed,32625,472856,Home,60,12.36,315,Approved,No,West,2024-11-05
+C0443,Male,46,Single,Graduate,Self-Employed,54397,450725,Education,24,7.75,722,Approved,No,North,2024-01-14
+C0444,Female,31,Single,Graduate,Self-Employed,78671,202478,Car,72,11.39,704,Rejected,No,West,2024-04-19
+C0445,Female,58,Married,Not Graduate,Salaried,136214,492436,Home,60,8.41,830,Approved,No,West,2024-08-11
+C0446,Male,22,Married,Graduate,Salaried,111785,175591,Education,12,14.98,376,Approved,No,West,2024-05-15
+C0447,Male,27,Single,Not Graduate,Salaried,86897,316793,Education,60,7.64,528,Approved,No,West,2024-05-08
+C0448,Female,38,Divorced,Not Graduate,Self-Employed,46149,170596,Car,36,7.79,596,Rejected,No,North,2024-10-08
+C0449,Male,47,Married,Not Graduate,Salaried,80030,494709,Education,60,14.31,809,Approved,No,East,2024-12-15
+C0450,Female,54,Divorced,Not Graduate,Self-Employed,89906,169957,Car,24,5.25,837,Approved,No,West,2024-11-03
+C0451,Female,47,Divorced,Not Graduate,Salaried,25283,442585,Car,12,11.97,625,Approved,No,South,2024-10-27
+C0452,Female,37,Single,Graduate,Salaried,27610,237204,Car,24,12.25,662,Rejected,No,West,2024-08-29
+C0453,Female,63,Single,Graduate,Self-Employed,63326,362546,Personal,72,13.36,658,Approved,Yes,North,2024-05-06
+C0454,Female,64,Single,Graduate,Salaried,34924,297820,Education,36,14.74,623,Approved,No,West,2024-02-07
+C0455,Male,44,Single,Not Graduate,Salaried,133143,331237,Car,72,14.76,625,Approved,No,South,2024-05-01
+C0456,Male,45,Married,Graduate,Self-Employed,130253,445980,Home,24,5.65,464,Rejected,No,North,2024-04-20
+C0457,Female,27,Married,Graduate,Salaried,96162,186871,Personal,24,13.22,754,Rejected,No,West,2024-02-29
+C0458,Female,26,Single,Graduate,Self-Employed,120297,346558,Personal,24,11.46,452,Rejected,No,South,2024-03-17
+C0459,Male,44,Married,Graduate,Salaried,20869,360239,Education,48,11.47,426,Approved,No,North,2024-03-26
+C0460,Male,53,Single,Graduate,Salaried,117088,248154,Car,36,6.28,492,Approved,No,West,2024-02-24
+C0461,Female,49,Divorced,Not Graduate,Salaried,21014,77307,Education,24,11.5,829,Approved,No,South,2024-03-08
+C0462,Male,63,Divorced,Graduate,Salaried,30103,480278,Personal,24,14.82,309,Rejected,No,North,2024-11-11
+C0463,Female,42,Divorced,Not Graduate,Salaried,102522,362576,Car,72,14.12,391,Approved,No,West,2024-10-03
+C0464,Male,46,Single,Not Graduate,Salaried,130317,299067,Home,72,9.39,438,Approved,No,North,2024-10-06
+C0465,Female,48,Divorced,Not Graduate,Salaried,116007,384593,Car,24,5.4,780,Rejected,No,South,2024-07-12
+C0466,Male,41,Married,Not Graduate,Salaried,53458,499955,Personal,12,8.62,748,Approved,No,West,2024-04-10
+C0467,Female,27,Divorced,Not Graduate,Self-Employed,110605,240998,Home,48,13.26,632,Approved,No,West,2024-02-20
+C0468,Male,37,Divorced,Graduate,Self-Employed,102409,476604,Car,72,12.01,639,Approved,No,West,2024-10-06
+C0469,Male,40,Divorced,Graduate,Salaried,43248,314718,Home,12,9.59,351,Approved,No,South,2024-07-02
+C0470,Female,61,Married,Graduate,Salaried,109160,441607,Home,48,5.55,765,Rejected,No,East,2024-10-23
+C0471,Male,40,Single,Not Graduate,Self-Employed,63516,126757,Personal,24,9.27,774,Approved,No,West,2024-05-06
+C0472,Female,42,Married,Graduate,Salaried,49061,58664,Home,36,9.69,700,Approved,Yes,South,2024-12-25
+C0473,Male,48,Single,Graduate,Salaried,44170,334528,Education,60,14.29,738,Approved,No,North,2024-07-20
+C0474,Female,60,Single,Not Graduate,Self-Employed,28024,298171,Personal,60,11.41,808,Approved,No,North,2024-09-07
+C0475,Male,27,Divorced,Not Graduate,Salaried,102214,171536,Education,24,8.12,452,Approved,No,South,2024-05-02
+C0476,Female,21,Single,Not Graduate,Salaried,123792,301629,Home,72,10.25,813,Approved,No,East,2024-05-21
+C0477,Male,52,Married,Not Graduate,Self-Employed,105947,264438,Education,12,5.66,802,Approved,No,South,2024-06-16
+C0478,Female,33,Married,Graduate,Salaried,63803,155528,Car,36,14.73,305,Approved,Yes,North,2024-03-19
+C0479,Male,50,Single,Not Graduate,Salaried,39296,473011,Home,48,8.6,799,Approved,No,North,2024-12-27
+C0480,Female,43,Divorced,Not Graduate,Self-Employed,111829,302698,Car,24,9.78,417,Approved,No,West,2024-12-08
+C0481,Female,39,Divorced,Graduate,Salaried,112708,314066,Education,36,8.55,784,Rejected,No,East,2024-05-25
+C0482,Female,52,Married,Graduate,Self-Employed,106664,280553,Car,36,11.83,767,Rejected,No,South,2024-03-04
+C0483,Male,50,Divorced,Not Graduate,Salaried,38257,205399,Home,72,11.62,460,Rejected,Yes,North,2024-10-14
+C0484,Female,49,Single,Graduate,Salaried,32855,227472,Car,48,12.15,569,Approved,No,North,2024-08-01
+C0485,Male,49,Single,Not Graduate,Self-Employed,105178,303783,Education,36,7.68,355,Approved,No,North,2024-08-27
+C0486,Female,50,Married,Not Graduate,Self-Employed,149876,236182,Education,72,8.16,527,Approved,No,South,2024-12-20
+C0487,Male,36,Single,Graduate,Salaried,121121,461843,Education,12,6.25,448,Approved,No,South,2024-10-17
+C0488,Female,60,Married,Graduate,Self-Employed,143324,481640,Home,72,11.56,345,Approved,No,East,2024-09-15
+C0489,Male,39,Single,Not Graduate,Self-Employed,40025,286836,Education,12,5.4,443,Approved,No,West,2024-08-01
+C0490,Male,38,Married,Not Graduate,Salaried,24458,94037,Home,12,10.98,639,Rejected,No,West,2024-10-20
+C0491,Female,21,Divorced,Not Graduate,Salaried,83610,214912,Car,36,13.7,712,Approved,No,West,2024-01-17
+C0492,Male,34,Single,Graduate,Salaried,90843,190272,Education,72,13.91,819,Approved,No,North,2024-08-27
+C0493,Male,22,Single,Not Graduate,Self-Employed,127237,229135,Car,12,9.49,643,Rejected,No,West,2024-04-08
+C0494,Female,48,Married,Not Graduate,Self-Employed,103961,193487,Personal,48,9.59,686,Approved,No,North,2024-10-22
+C0495,Male,50,Married,Not Graduate,Self-Employed,69831,23074,Car,36,5.77,772,Rejected,No,East,2024-10-27
+C0496,Male,58,Single,Not Graduate,Self-Employed,63427,151621,Personal,72,11.71,574,Rejected,Yes,North,2024-09-16
+C0497,Male,24,Married,Not Graduate,Salaried,113809,297107,Car,72,13.21,652,Rejected,No,East,2024-03-28
+C0498,Female,21,Single,Graduate,Self-Employed,58506,489672,Home,60,7.45,365,Approved,Yes,East,2024-10-31
+C0499,Male,28,Divorced,Not Graduate,Salaried,25668,232434,Car,72,9.21,378,Approved,No,West,2024-03-19
+C0500,Female,49,Married,Not Graduate,Self-Employed,111470,237679,Home,36,13.39,501,Approved,No,West,2024-06-12
+C0501,Male,59,Single,Not Graduate,Salaried,67195,57265,Home,48,13.77,412,Approved,No,North,2024-01-06
+C0502,Male,23,Divorced,Not Graduate,Salaried,93233,21061,Education,72,7.43,390,Approved,No,South,2024-01-10
+C0503,Male,52,Divorced,Graduate,Salaried,44417,456442,Home,60,10.51,440,Approved,Yes,West,2024-04-11
+C0504,Female,30,Single,Graduate,Self-Employed,101982,164882,Personal,36,6.92,588,Approved,No,West,2024-11-22
+C0505,Male,30,Married,Graduate,Salaried,126133,458222,Education,12,6.02,710,Approved,No,South,2024-08-20
+C0506,Male,39,Single,Not Graduate,Salaried,30751,118502,Education,24,14.11,676,Rejected,No,South,2024-10-23
+C0507,Female,54,Divorced,Not Graduate,Self-Employed,66218,289944,Car,24,13.21,683,Rejected,No,West,2024-06-24
+C0508,Male,53,Single,Graduate,Salaried,146649,383336,Home,12,12.6,451,Approved,No,South,2024-10-17
+C0509,Female,43,Married,Graduate,Self-Employed,27352,261505,Home,72,5.49,618,Approved,No,North,2024-02-02
+C0510,Female,48,Divorced,Graduate,Self-Employed,99052,112228,Personal,24,13.44,668,Rejected,No,East,2024-07-02
+C0511,Male,52,Single,Not Graduate,Salaried,108835,211548,Car,24,9.38,761,Approved,No,East,2024-06-05
+C0512,Female,27,Married,Not Graduate,Salaried,117493,467676,Car,12,8.42,311,Rejected,No,West,2024-12-13
+C0513,Male,49,Divorced,Graduate,Self-Employed,48927,455983,Education,72,10.46,455,Rejected,No,West,2024-12-03
+C0514,Female,28,Married,Graduate,Salaried,61094,295198,Education,72,5.91,776,Approved,No,North,2024-05-19
+C0515,Female,21,Divorced,Graduate,Self-Employed,121948,473535,Education,12,12.57,700,Rejected,No,South,2024-12-20
+C0516,Male,23,Single,Not Graduate,Self-Employed,74122,181469,Personal,72,10.82,476,Approved,No,West,2024-05-27
+C0517,Female,44,Married,Not Graduate,Self-Employed,49493,18233,Personal,72,6.87,640,Approved,No,East,2024-09-14
+C0518,Female,43,Divorced,Not Graduate,Salaried,112247,247277,Education,36,6.88,356,Approved,No,North,2024-09-02
+C0519,Female,28,Married,Graduate,Self-Employed,93539,488236,Car,36,6.84,747,Approved,No,North,2024-10-09
+C0520,Female,57,Married,Graduate,Salaried,51707,161140,Personal,12,5.57,502,Rejected,No,South,2024-04-24
+C0521,Female,23,Single,Not Graduate,Salaried,88814,332871,Car,48,10.88,501,Approved,No,West,2024-03-13
+C0522,Male,53,Married,Graduate,Salaried,27296,357754,Car,24,13.4,629,Approved,Yes,West,2024-04-16
+C0523,Female,48,Divorced,Not Graduate,Salaried,45398,337597,Home,36,5.17,662,Approved,No,North,2024-07-18
+C0524,Male,28,Divorced,Graduate,Self-Employed,55842,109135,Education,24,5.49,753,Rejected,No,East,2024-06-20
+C0525,Female,54,Divorced,Graduate,Salaried,33261,424048,Home,60,10.73,655,Rejected,No,West,2024-05-02
+C0526,Male,55,Divorced,Graduate,Self-Employed,96709,375608,Education,12,13.19,515,Rejected,Yes,East,2024-02-10
+C0527,Male,52,Single,Graduate,Self-Employed,115985,222314,Education,48,8.27,322,Approved,No,North,2024-07-28
+C0528,Female,44,Married,Not Graduate,Salaried,126616,18682,Car,60,8.5,454,Approved,No,West,2024-05-05
+C0529,Female,34,Single,Graduate,Self-Employed,76704,490514,Education,60,10.96,485,Approved,No,East,2024-02-28
+C0530,Female,52,Married,Not Graduate,Self-Employed,87173,159455,Car,72,7.74,548,Approved,No,North,2024-01-17
+C0531,Male,63,Married,Not Graduate,Salaried,51781,325304,Car,60,5.27,433,Approved,No,East,2024-08-06
+C0532,Female,36,Married,Not Graduate,Self-Employed,33652,229404,Education,12,12.35,620,Approved,No,West,2024-12-05
+C0533,Male,24,Single,Graduate,Self-Employed,25103,290810,Car,36,11.26,689,Approved,No,South,2024-12-02
+C0534,Male,57,Married,Not Graduate,Self-Employed,45500,325961,Car,12,10.81,733,Rejected,No,East,2024-04-26
+C0535,Male,41,Single,Not Graduate,Self-Employed,135332,96198,Car,36,12.42,321,Approved,No,South,2024-03-25
+C0536,Female,34,Divorced,Not Graduate,Salaried,120336,432858,Personal,60,11.75,424,Approved,No,West,2024-02-23
+C0537,Female,51,Divorced,Graduate,Self-Employed,55529,46830,Car,60,7.06,378,Approved,No,South,2024-02-10
+C0538,Male,38,Married,Graduate,Self-Employed,133499,15234,Personal,48,8.52,350,Rejected,Yes,North,2024-06-01
+C0539,Male,27,Single,Not Graduate,Self-Employed,38452,62616,Personal,36,6.26,475,Rejected,No,South,2024-05-01
+C0540,Female,30,Divorced,Graduate,Self-Employed,69393,276365,Car,60,6.3,552,Rejected,No,East,2024-05-26
+C0541,Male,27,Single,Not Graduate,Salaried,51174,147482,Car,72,11.76,545,Approved,No,East,2024-06-19
+C0542,Female,53,Single,Not Graduate,Self-Employed,84450,216127,Personal,24,13.59,405,Rejected,No,South,2024-02-26
+C0543,Male,43,Married,Graduate,Salaried,55436,197485,Personal,48,14.63,492,Approved,No,North,2024-02-29
+C0544,Female,41,Divorced,Not Graduate,Self-Employed,67406,6051,Car,12,11.28,615,Approved,No,West,2024-09-15
+C0545,Male,39,Married,Graduate,Salaried,83059,377673,Car,48,6.84,601,Rejected,No,South,2024-10-28
+C0546,Female,39,Married,Graduate,Salaried,35954,473517,Education,24,6.06,847,Approved,No,East,2024-03-04
+C0547,Male,56,Divorced,Not Graduate,Salaried,102722,81918,Personal,36,13.13,567,Approved,No,East,2024-11-29
+C0548,Female,49,Divorced,Graduate,Salaried,139747,83116,Personal,12,10.79,469,Approved,No,South,2024-11-03
+C0549,Female,38,Single,Graduate,Salaried,32356,389370,Education,12,11.18,754,Approved,No,South,2024-08-28
+C0550,Male,22,Divorced,Not Graduate,Self-Employed,148128,454779,Personal,36,12.81,591,Rejected,No,South,2024-12-23
+C0551,Male,21,Single,Not Graduate,Self-Employed,118499,233931,Home,48,12.03,440,Approved,No,West,2024-10-27
+C0552,Female,25,Single,Graduate,Self-Employed,22187,311901,Personal,60,13.34,445,Approved,No,East,2024-08-13
+C0553,Male,40,Single,Graduate,Salaried,97243,388152,Education,48,5.56,724,Approved,No,East,2024-04-20
+C0554,Female,31,Divorced,Not Graduate,Self-Employed,55098,213547,Home,24,12.48,613,Approved,No,East,2024-05-28
+C0555,Male,62,Married,Graduate,Salaried,112471,449473,Car,72,13.51,483,Approved,No,West,2024-08-24
+C0556,Female,22,Single,Graduate,Salaried,41225,231572,Education,60,7.86,427,Approved,No,North,2024-05-03
+C0557,Female,23,Married,Graduate,Self-Employed,23606,136379,Education,48,11.4,586,Approved,No,East,2024-07-28
+C0558,Female,43,Married,Graduate,Self-Employed,148664,61889,Car,72,8.14,552,Approved,No,East,2024-02-11
+C0559,Female,32,Divorced,Graduate,Salaried,77620,467111,Education,72,14.58,685,Rejected,No,North,2024-10-18
+C0560,Female,40,Married,Graduate,Salaried,52828,231256,Personal,36,5.33,529,Approved,Yes,West,2024-04-24
+C0561,Female,25,Married,Graduate,Self-Employed,146270,303088,Car,24,10.8,570,Approved,No,North,2024-12-27
+C0562,Male,57,Divorced,Not Graduate,Self-Employed,46489,366699,Education,24,6.67,714,Approved,No,North,2024-12-11
+C0563,Male,58,Single,Not Graduate,Self-Employed,34387,43134,Car,24,12.12,497,Approved,No,North,2024-01-31
+C0564,Male,50,Married,Not Graduate,Self-Employed,89463,425539,Car,60,6.76,622,Rejected,Yes,North,2024-03-03
+C0565,Female,29,Divorced,Not Graduate,Salaried,91832,207834,Car,12,7.35,355,Rejected,Yes,West,2024-02-19
+C0566,Female,54,Married,Not Graduate,Self-Employed,115980,485441,Home,60,9.94,502,Approved,No,West,2024-08-20
+C0567,Female,64,Married,Graduate,Self-Employed,131926,232579,Education,48,14.15,437,Rejected,No,North,2024-04-25
+C0568,Female,55,Single,Graduate,Self-Employed,132429,30954,Home,72,7.12,721,Approved,No,South,2024-11-05
+C0569,Male,42,Married,Graduate,Salaried,22591,191093,Education,72,6.44,356,Approved,No,South,2024-06-26
+C0570,Male,64,Divorced,Graduate,Salaried,143446,357103,Personal,12,12.59,370,Approved,No,South,2024-09-26
+C0571,Female,44,Married,Not Graduate,Salaried,130431,231999,Personal,48,10.01,671,Approved,Yes,South,2024-08-03
+C0572,Male,37,Single,Graduate,Salaried,68516,215938,Personal,12,14.12,813,Approved,No,East,2024-10-17
+C0573,Male,30,Single,Graduate,Self-Employed,111683,206499,Education,72,6.47,383,Rejected,No,West,2024-11-28
+C0574,Female,50,Divorced,Not Graduate,Salaried,82061,272136,Car,60,11.46,342,Approved,No,West,2024-12-01
+C0575,Male,43,Single,Graduate,Self-Employed,124425,6961,Car,24,7.33,432,Rejected,No,North,2024-06-14
+C0576,Female,52,Married,Graduate,Self-Employed,86736,17497,Home,72,6.57,694,Rejected,No,East,2024-10-02
+C0577,Male,37,Single,Not Graduate,Self-Employed,101257,430767,Home,36,11.83,364,Approved,No,North,2024-03-09
+C0578,Female,37,Divorced,Graduate,Self-Employed,81753,474600,Personal,24,10.94,589,Approved,No,North,2024-12-26
+C0579,Female,34,Single,Graduate,Salaried,104774,261446,Home,72,12.55,675,Approved,Yes,West,2024-02-28
+C0580,Female,29,Single,Graduate,Salaried,31087,453971,Education,60,8.09,766,Rejected,No,East,2024-08-29
+C0581,Female,60,Single,Graduate,Salaried,50816,280399,Education,12,9.48,512,Approved,No,South,2024-04-29
+C0582,Male,22,Divorced,Graduate,Self-Employed,43408,140639,Home,24,9.05,447,Approved,No,West,2024-02-02
+C0583,Female,45,Single,Not Graduate,Self-Employed,144116,315991,Home,60,14.84,770,Approved,No,East,2024-08-30
+C0584,Female,59,Single,Not Graduate,Self-Employed,125276,240889,Home,48,7.92,448,Approved,No,East,2024-09-16
+C0585,Female,29,Married,Not Graduate,Self-Employed,20136,184075,Home,36,7.95,387,Approved,No,West,2024-09-05
+C0586,Male,42,Divorced,Not Graduate,Self-Employed,37413,25389,Personal,24,8.55,623,Approved,No,West,2024-04-17
+C0587,Female,63,Single,Not Graduate,Salaried,133650,180595,Personal,12,10.65,695,Approved,No,North,2024-08-01
+C0588,Male,24,Divorced,Not Graduate,Self-Employed,79500,390946,Home,48,7.52,703,Approved,No,North,2024-05-16
+C0589,Female,46,Single,Graduate,Salaried,104514,328720,Education,60,14.15,381,Approved,No,North,2024-09-15
+C0590,Male,49,Single,Not Graduate,Self-Employed,76358,311063,Personal,36,7.66,585,Approved,No,South,2024-04-09
+C0591,Male,54,Single,Not Graduate,Self-Employed,86197,218175,Education,12,13.96,681,Approved,No,West,2024-01-16
+C0592,Female,43,Married,Graduate,Salaried,120776,8358,Car,60,6.03,569,Approved,No,East,2024-06-22
+C0593,Male,57,Married,Graduate,Salaried,112789,355679,Education,60,11.57,591,Approved,No,West,2024-07-26
+C0594,Female,31,Married,Not Graduate,Self-Employed,112420,257557,Home,24,14.07,752,Approved,Yes,East,2024-07-11
+C0595,Female,26,Divorced,Graduate,Self-Employed,52854,212596,Car,24,6.69,323,Approved,No,South,2024-03-13
+C0596,Female,38,Divorced,Not Graduate,Self-Employed,96240,259488,Personal,12,14.68,610,Approved,No,West,2024-08-22
+C0597,Male,41,Married,Graduate,Self-Employed,124523,110982,Personal,72,9.53,760,Approved,No,East,2024-11-24
+C0598,Male,62,Divorced,Not Graduate,Salaried,149494,233129,Car,72,14.46,507,Approved,No,East,2024-01-08
+C0599,Female,56,Single,Graduate,Self-Employed,110063,272842,Education,60,11.77,737,Approved,No,North,2024-07-29
+C0600,Female,61,Single,Graduate,Salaried,36322,333953,Personal,24,8.02,837,Rejected,No,South,2024-06-08
+C0601,Male,58,Single,Not Graduate,Self-Employed,133053,98079,Home,36,6.88,635,Rejected,No,West,2024-02-28
+C0602,Female,54,Married,Not Graduate,Salaried,26968,60805,Car,36,8.04,721,Rejected,No,North,2024-09-18
+C0603,Female,37,Divorced,Not Graduate,Salaried,47518,167421,Home,60,5.93,620,Rejected,No,South,2024-03-05
+C0604,Female,57,Married,Not Graduate,Self-Employed,71925,212849,Car,24,6.44,796,Approved,No,North,2024-08-01
+C0605,Male,45,Divorced,Not Graduate,Salaried,79848,448464,Personal,12,6.05,462,Approved,No,West,2024-08-08
+C0606,Male,58,Single,Graduate,Self-Employed,131900,342177,Education,12,9.23,840,Approved,No,East,2024-05-08
+C0607,Male,32,Married,Not Graduate,Salaried,113422,243483,Car,12,12.96,464,Approved,No,West,2024-08-02
+C0608,Female,43,Divorced,Not Graduate,Self-Employed,21700,365383,Car,36,6.41,594,Approved,No,South,2024-09-02
+C0609,Female,62,Divorced,Graduate,Salaried,113782,397551,Home,24,6.3,341,Rejected,Yes,West,2024-01-02
+C0610,Female,42,Single,Graduate,Self-Employed,121004,49041,Personal,24,11.43,584,Approved,No,South,2024-06-02
+C0611,Male,41,Married,Not Graduate,Self-Employed,43199,299098,Home,36,6.97,686,Approved,No,North,2024-05-27
+C0612,Female,47,Married,Graduate,Salaried,64589,275146,Personal,12,5.98,437,Approved,No,South,2024-12-25
+C0613,Female,51,Married,Graduate,Salaried,52115,336927,Home,12,6.67,486,Approved,No,East,2024-01-03
+C0614,Female,26,Single,Not Graduate,Salaried,81934,112524,Car,60,14.24,730,Approved,No,East,2024-01-28
+C0615,Female,47,Married,Graduate,Salaried,136335,223306,Home,72,13.21,715,Rejected,No,East,2024-07-13
+C0616,Male,60,Single,Graduate,Self-Employed,140726,392001,Education,48,8.54,725,Approved,No,North,2024-02-27
+C0617,Male,54,Single,Not Graduate,Salaried,74316,24738,Personal,72,11.56,715,Rejected,No,South,2024-05-11
+C0618,Female,32,Single,Not Graduate,Self-Employed,25520,277847,Personal,24,10.37,325,Approved,Yes,North,2024-11-30
+C0619,Male,27,Divorced,Graduate,Salaried,129814,118776,Car,24,11.77,670,Rejected,No,West,2024-01-27
+C0620,Male,30,Married,Graduate,Self-Employed,56455,185494,Personal,24,11.83,684,Approved,No,West,2024-03-01
+C0621,Female,37,Married,Not Graduate,Self-Employed,135284,481322,Education,72,11.29,355,Approved,Yes,West,2024-02-06
+C0622,Female,46,Single,Graduate,Self-Employed,106465,197971,Home,48,7.66,552,Approved,No,West,2024-06-27
+C0623,Male,41,Single,Graduate,Self-Employed,143364,410608,Car,60,5.39,405,Rejected,Yes,East,2024-04-07
+C0624,Female,48,Married,Graduate,Salaried,61605,311868,Education,72,9.56,429,Rejected,No,South,2024-01-09
+C0625,Male,22,Single,Not Graduate,Salaried,34955,299443,Personal,48,13.91,675,Approved,No,East,2024-09-22
+C0626,Female,63,Married,Graduate,Self-Employed,64049,282785,Personal,12,10.69,607,Approved,Yes,South,2024-05-09
+C0627,Male,21,Divorced,Graduate,Salaried,33917,346678,Education,12,13.32,390,Rejected,Yes,South,2024-02-13
+C0628,Female,56,Single,Not Graduate,Salaried,90293,273449,Home,24,14.92,692,Approved,No,North,2024-12-01
+C0629,Male,46,Married,Graduate,Self-Employed,98581,234334,Home,36,6.64,833,Approved,No,West,2024-03-29
+C0630,Male,49,Single,Graduate,Salaried,139072,285926,Car,24,11.92,409,Approved,No,South,2024-01-26
+C0631,Male,41,Married,Not Graduate,Salaried,84925,345401,Personal,36,11.74,639,Approved,No,West,2024-08-25
+C0632,Female,31,Married,Not Graduate,Salaried,127216,241371,Education,48,14.8,655,Rejected,No,West,2024-11-07
+C0633,Male,60,Single,Not Graduate,Self-Employed,90269,82963,Home,12,14.86,467,Rejected,No,West,2024-03-15
+C0634,Male,31,Divorced,Not Graduate,Salaried,50954,126987,Car,72,11.87,751,Approved,Yes,East,2024-12-18
+C0635,Female,56,Married,Graduate,Self-Employed,116671,156638,Personal,36,7.44,404,Approved,No,West,2024-12-13
+C0636,Female,59,Married,Graduate,Salaried,92617,129591,Personal,48,12.99,449,Rejected,No,South,2024-08-22
+C0637,Male,60,Married,Not Graduate,Salaried,61458,72766,Car,12,6.07,445,Approved,No,East,2024-01-04
+C0638,Male,55,Divorced,Not Graduate,Salaried,109037,11511,Car,72,12.81,598,Rejected,No,West,2024-11-03
+C0639,Female,54,Divorced,Graduate,Self-Employed,41113,119816,Home,36,14.1,466,Approved,No,North,2024-05-25
+C0640,Female,44,Single,Not Graduate,Self-Employed,119977,254432,Education,24,8.83,347,Approved,Yes,West,2024-01-12
+C0641,Female,42,Divorced,Graduate,Salaried,132622,424393,Personal,24,11.31,538,Rejected,No,West,2024-02-06
+C0642,Female,25,Single,Not Graduate,Self-Employed,145947,271909,Education,24,9.3,306,Approved,No,East,2024-05-08
+C0643,Female,53,Single,Graduate,Salaried,110226,156426,Personal,48,9.38,763,Approved,No,South,2024-03-25
+C0644,Male,56,Divorced,Not Graduate,Self-Employed,63939,291073,Personal,24,8.1,752,Approved,No,West,2024-08-12
+C0645,Female,40,Single,Not Graduate,Self-Employed,49345,164892,Education,60,12.62,670,Approved,No,East,2024-11-05
+C0646,Male,39,Divorced,Graduate,Salaried,144616,116576,Car,12,14.36,848,Approved,No,East,2024-08-17
+C0647,Male,55,Single,Not Graduate,Salaried,66313,427739,Home,48,14.41,786,Rejected,No,South,2024-11-17
+C0648,Male,63,Divorced,Graduate,Salaried,130107,76088,Personal,72,6.75,510,Rejected,No,East,2024-09-27
+C0649,Female,37,Divorced,Graduate,Salaried,141866,464379,Car,24,13.75,464,Approved,No,South,2024-12-18
+C0650,Male,63,Single,Graduate,Self-Employed,112365,82525,Personal,12,12.37,424,Approved,No,North,2024-01-11
+C0651,Male,54,Married,Graduate,Self-Employed,120598,18780,Home,36,7.53,636,Approved,No,West,2024-11-14
+C0652,Female,29,Single,Graduate,Self-Employed,89166,273733,Personal,24,5.67,491,Approved,No,East,2024-11-16
+C0653,Male,46,Divorced,Not Graduate,Salaried,67861,433028,Home,12,7.68,513,Approved,No,North,2024-01-04
+C0654,Male,22,Married,Not Graduate,Salaried,117406,360808,Home,60,14.12,627,Rejected,No,East,2024-09-16
+C0655,Female,29,Single,Graduate,Self-Employed,69298,444155,Personal,36,11.33,680,Approved,Yes,East,2024-11-30
+C0656,Male,29,Single,Not Graduate,Salaried,67221,449709,Personal,60,12.21,538,Rejected,No,North,2024-05-04
+C0657,Male,60,Single,Graduate,Self-Employed,64942,109188,Home,72,7.57,831,Approved,No,East,2024-12-21
+C0658,Male,37,Married,Not Graduate,Self-Employed,23453,98326,Car,12,12.19,381,Approved,No,East,2024-01-16
+C0659,Female,21,Divorced,Not Graduate,Self-Employed,122811,308097,Education,60,5.28,662,Approved,No,North,2024-08-27
+C0660,Female,45,Single,Not Graduate,Self-Employed,74935,70785,Home,72,8.75,804,Approved,No,East,2024-11-23
+C0661,Female,63,Single,Not Graduate,Self-Employed,142439,24309,Personal,12,11.27,501,Approved,No,South,2024-05-07
+C0662,Male,60,Single,Graduate,Salaried,63370,59195,Personal,12,6.46,803,Rejected,No,East,2024-11-16
+C0663,Male,62,Single,Graduate,Salaried,123932,30901,Car,60,13.23,336,Approved,No,West,2024-12-19
+C0664,Female,45,Single,Not Graduate,Salaried,28328,159648,Education,12,7.35,701,Rejected,No,East,2024-05-27
+C0665,Male,59,Divorced,Not Graduate,Self-Employed,35534,429724,Home,24,11.52,475,Approved,No,West,2024-08-29
+C0666,Male,55,Divorced,Graduate,Self-Employed,105280,472927,Home,12,9.05,844,Rejected,No,West,2024-05-15
+C0667,Female,23,Single,Not Graduate,Self-Employed,104925,30464,Education,48,10.96,766,Approved,No,East,2024-07-30
+C0668,Female,57,Married,Graduate,Self-Employed,56320,458497,Home,72,6.07,500,Rejected,No,North,2024-10-10
+C0669,Male,64,Divorced,Graduate,Salaried,69170,283404,Education,12,5.17,839,Approved,No,South,2024-10-28
+C0670,Male,64,Married,Graduate,Salaried,120546,129997,Personal,48,14.1,846,Rejected,No,South,2024-04-16
+C0671,Male,50,Divorced,Not Graduate,Self-Employed,100201,302584,Education,12,7.7,693,Rejected,No,East,2024-05-01
+C0672,Female,58,Single,Graduate,Self-Employed,148935,362226,Home,12,13.2,341,Approved,No,North,2024-10-12
+C0673,Female,54,Divorced,Not Graduate,Self-Employed,141006,372727,Education,60,14.99,692,Approved,No,North,2024-11-18
+C0674,Female,32,Single,Graduate,Salaried,123401,61683,Car,24,7.11,740,Approved,No,South,2024-01-28
+C0675,Female,39,Divorced,Not Graduate,Salaried,28640,391350,Personal,72,7.65,805,Rejected,No,North,2024-07-07
+C0676,Male,57,Single,Not Graduate,Salaried,120252,177502,Personal,24,11.63,619,Approved,No,East,2024-10-07
+C0677,Female,64,Single,Not Graduate,Self-Employed,111057,400203,Education,36,14.65,514,Approved,No,East,2024-06-06
+C0678,Female,37,Single,Graduate,Self-Employed,50049,161177,Home,60,14.16,370,Approved,No,North,2024-10-03
+C0679,Female,30,Single,Graduate,Salaried,25618,83484,Car,60,10.03,535,Approved,No,East,2024-09-21
+C0680,Female,32,Married,Not Graduate,Self-Employed,122540,254819,Personal,24,12.95,580,Rejected,No,West,2024-04-20
+C0681,Female,36,Single,Not Graduate,Salaried,76053,411242,Personal,60,6.36,461,Approved,No,South,2024-10-16
+C0682,Male,44,Married,Not Graduate,Self-Employed,21920,335453,Home,24,14.77,490,Approved,No,East,2024-10-16
+C0683,Male,39,Married,Graduate,Salaried,63937,313071,Home,60,14.64,308,Rejected,No,North,2024-10-14
+C0684,Female,28,Single,Graduate,Self-Employed,89724,211486,Car,12,6.64,359,Approved,Yes,South,2024-01-24
+C0685,Male,51,Married,Graduate,Salaried,32207,455751,Education,24,7.99,524,Approved,Yes,East,2024-01-08
+C0686,Female,41,Divorced,Graduate,Salaried,85774,310090,Home,24,6.0,586,Approved,No,South,2024-01-16
+C0687,Female,37,Single,Not Graduate,Salaried,52972,393647,Education,48,7.72,468,Approved,No,North,2024-09-27
+C0688,Male,43,Married,Not Graduate,Salaried,30799,454777,Car,60,13.16,361,Approved,No,West,2024-02-12
+C0689,Male,57,Single,Graduate,Salaried,91088,146449,Education,60,8.78,648,Rejected,No,West,2024-06-14
+C0690,Female,36,Single,Graduate,Salaried,48916,58592,Personal,24,5.88,741,Approved,Yes,East,2024-10-06
+C0691,Female,26,Single,Not Graduate,Self-Employed,90463,143419,Education,12,8.42,313,Approved,No,West,2024-07-08
+C0692,Female,28,Married,Graduate,Self-Employed,113500,300920,Car,12,14.81,463,Approved,No,East,2024-12-28
+C0693,Male,45,Divorced,Graduate,Self-Employed,96700,401999,Car,72,11.3,719,Approved,Yes,South,2024-04-30
+C0694,Female,38,Divorced,Graduate,Salaried,57158,60798,Car,12,9.16,819,Rejected,Yes,East,2024-10-29
+C0695,Female,45,Married,Graduate,Salaried,104607,140370,Education,60,6.67,847,Approved,Yes,East,2024-07-30
+C0696,Female,32,Single,Graduate,Self-Employed,139639,337348,Personal,48,14.86,327,Approved,Yes,East,2024-09-21
+C0697,Male,35,Married,Graduate,Salaried,133945,353351,Home,24,13.21,745,Approved,No,West,2024-12-08
+C0698,Female,46,Married,Not Graduate,Salaried,91696,367500,Personal,36,7.81,507,Approved,No,East,2024-05-12
+C0699,Female,61,Married,Graduate,Salaried,81510,453377,Education,48,5.7,769,Approved,No,North,2024-01-23
+C0700,Male,46,Single,Graduate,Salaried,140076,327796,Education,36,5.57,403,Approved,No,East,2024-04-19
+C0701,Female,52,Married,Not Graduate,Salaried,78692,432700,Home,48,6.2,725,Approved,No,South,2024-03-06
+C0702,Female,30,Single,Not Graduate,Self-Employed,81744,496830,Education,12,10.81,400,Rejected,No,North,2024-07-10
+C0703,Male,36,Married,Not Graduate,Self-Employed,35810,396716,Car,60,14.29,840,Approved,No,South,2024-03-27
+C0704,Female,27,Divorced,Graduate,Self-Employed,25126,248767,Car,36,9.97,821,Rejected,No,South,2024-05-07
+C0705,Male,37,Married,Not Graduate,Self-Employed,50009,25922,Car,48,13.43,405,Rejected,No,South,2024-11-03
+C0706,Male,43,Married,Graduate,Self-Employed,119120,432244,Car,60,9.46,576,Approved,No,North,2024-04-20
+C0707,Female,46,Divorced,Graduate,Salaried,131718,418532,Car,36,12.09,364,Approved,Yes,North,2024-05-05
+C0708,Female,41,Single,Graduate,Salaried,110932,344140,Education,24,12.32,487,Approved,No,West,2024-12-16
+C0709,Female,42,Single,Not Graduate,Salaried,20192,415184,Home,48,6.74,616,Approved,No,North,2024-10-03
+C0710,Female,27,Married,Not Graduate,Salaried,136464,297410,Home,24,8.61,437,Rejected,No,East,2024-06-08
+C0711,Male,34,Divorced,Not Graduate,Self-Employed,56413,231817,Car,12,11.37,642,Approved,No,South,2024-06-20
+C0712,Female,35,Single,Not Graduate,Self-Employed,32816,422216,Education,24,5.71,404,Approved,No,West,2024-05-20
+C0713,Male,27,Married,Not Graduate,Self-Employed,59082,412227,Personal,24,8.62,845,Approved,No,North,2024-03-24
+C0714,Female,29,Divorced,Graduate,Salaried,85048,7866,Personal,72,10.35,679,Approved,Yes,South,2024-06-20
+C0715,Female,28,Single,Graduate,Self-Employed,143130,117669,Education,48,14.96,409,Approved,No,North,2024-12-19
+C0716,Female,43,Single,Graduate,Salaried,70940,273042,Car,12,9.75,844,Rejected,No,West,2024-01-02
+C0717,Male,49,Divorced,Graduate,Self-Employed,52130,285539,Home,24,13.16,653,Approved,No,North,2024-07-20
+C0718,Female,38,Divorced,Not Graduate,Self-Employed,60142,175091,Education,60,9.32,616,Rejected,No,North,2024-09-06
+C0719,Female,51,Divorced,Not Graduate,Salaried,149564,271150,Personal,36,12.96,565,Approved,No,South,2024-04-23
+C0720,Female,50,Divorced,Graduate,Salaried,56468,170465,Personal,24,10.95,364,Approved,No,East,2024-06-24
+C0721,Female,59,Married,Not Graduate,Self-Employed,50698,278100,Personal,12,13.87,632,Approved,No,North,2024-08-02
+C0722,Male,55,Divorced,Not Graduate,Self-Employed,30655,448258,Car,24,9.11,812,Approved,Yes,West,2024-08-22
+C0723,Female,38,Single,Graduate,Salaried,67897,494415,Personal,36,11.04,432,Approved,No,North,2024-06-12
+C0724,Male,62,Single,Graduate,Self-Employed,50075,404294,Education,12,11.3,839,Rejected,No,North,2024-12-23
+C0725,Male,59,Married,Not Graduate,Self-Employed,29359,427847,Education,48,9.17,834,Rejected,No,East,2024-07-05
+C0726,Male,37,Single,Not Graduate,Salaried,149048,362820,Personal,12,6.44,795,Approved,No,South,2024-11-30
+C0727,Male,34,Single,Graduate,Self-Employed,122197,126724,Education,48,5.94,668,Approved,Yes,West,2024-12-15
+C0728,Male,51,Divorced,Graduate,Salaried,125115,67901,Personal,12,5.17,398,Approved,No,South,2024-12-30
+C0729,Male,44,Single,Graduate,Self-Employed,62056,374371,Personal,36,13.74,616,Rejected,No,South,2024-12-13
+C0730,Female,55,Married,Not Graduate,Salaried,71831,205569,Home,36,7.36,422,Approved,No,South,2024-10-20
+C0731,Male,64,Divorced,Graduate,Self-Employed,79191,493029,Car,12,7.12,619,Rejected,No,North,2024-03-15
+C0732,Male,54,Divorced,Graduate,Salaried,138592,122192,Car,24,12.36,794,Approved,No,East,2024-02-23
+C0733,Male,23,Married,Not Graduate,Self-Employed,141948,177646,Home,36,8.2,756,Approved,No,North,2024-07-28
+C0734,Female,57,Divorced,Not Graduate,Salaried,53272,298561,Home,48,10.06,821,Rejected,No,West,2024-06-08
+C0735,Female,63,Divorced,Not Graduate,Self-Employed,128117,355164,Car,48,6.63,819,Approved,Yes,East,2024-04-19
+C0736,Male,60,Married,Not Graduate,Self-Employed,34671,350783,Personal,60,14.6,614,Approved,No,South,2024-10-16
+C0737,Female,46,Divorced,Not Graduate,Self-Employed,47048,463222,Personal,72,13.52,841,Approved,No,East,2024-02-15
+C0738,Male,43,Married,Graduate,Self-Employed,96274,99881,Car,72,13.64,778,Approved,Yes,West,2024-06-15
+C0739,Male,64,Married,Graduate,Self-Employed,45963,247934,Personal,72,9.07,319,Approved,Yes,North,2024-11-27
+C0740,Female,59,Single,Not Graduate,Self-Employed,63954,437670,Home,48,12.62,429,Approved,No,North,2024-04-25
+C0741,Male,35,Single,Not Graduate,Self-Employed,92309,137659,Personal,60,6.44,592,Rejected,No,South,2024-12-22
+C0742,Female,24,Divorced,Not Graduate,Self-Employed,122120,126688,Personal,72,5.09,431,Approved,No,North,2024-09-23
+C0743,Female,49,Divorced,Not Graduate,Self-Employed,115430,120584,Education,72,5.2,655,Rejected,Yes,North,2024-10-06
+C0744,Male,42,Married,Not Graduate,Salaried,20717,190782,Education,12,10.87,353,Approved,No,West,2024-07-19
+C0745,Male,45,Divorced,Graduate,Salaried,31676,353711,Education,12,9.55,686,Approved,Yes,East,2024-12-08
+C0746,Female,33,Married,Graduate,Self-Employed,24434,227820,Personal,12,10.18,564,Approved,No,North,2024-02-06
+C0747,Male,38,Married,Graduate,Salaried,69810,343030,Car,24,5.07,514,Approved,No,West,2024-04-14
+C0748,Male,53,Divorced,Graduate,Self-Employed,123361,417032,Home,72,9.23,759,Approved,No,West,2024-02-20
+C0749,Male,36,Married,Not Graduate,Self-Employed,138696,221896,Personal,24,12.18,757,Rejected,No,South,2024-05-21
+C0750,Female,62,Single,Graduate,Salaried,114636,296576,Car,60,9.43,342,Approved,No,West,2024-07-25
+C0751,Female,64,Divorced,Not Graduate,Self-Employed,24994,184689,Personal,48,12.32,577,Approved,No,South,2024-08-08
+C0752,Male,22,Single,Not Graduate,Self-Employed,24234,339517,Home,72,7.33,429,Approved,No,North,2024-03-23
+C0753,Female,55,Divorced,Not Graduate,Salaried,89300,170289,Personal,48,13.13,649,Rejected,No,South,2024-01-22
+C0754,Female,62,Married,Graduate,Salaried,63949,288028,Home,12,10.88,843,Rejected,No,West,2024-11-23
+C0755,Female,54,Divorced,Not Graduate,Self-Employed,57405,272598,Personal,72,7.11,405,Approved,Yes,East,2024-05-09
+C0756,Female,50,Single,Graduate,Salaried,54872,79960,Home,36,7.37,300,Approved,Yes,East,2024-04-02
+C0757,Female,33,Married,Graduate,Salaried,62215,107421,Personal,24,11.28,731,Approved,No,North,2024-07-18
+C0758,Male,33,Divorced,Not Graduate,Self-Employed,43185,243245,Home,24,13.3,605,Approved,No,North,2024-01-14
+C0759,Male,38,Divorced,Not Graduate,Salaried,63442,48618,Education,72,9.16,826,Approved,No,East,2024-11-04
+C0760,Male,52,Divorced,Not Graduate,Salaried,143263,482164,Personal,12,7.58,352,Approved,No,South,2024-11-28
+C0761,Female,52,Single,Graduate,Self-Employed,71759,460887,Personal,24,13.67,819,Approved,No,North,2024-08-14
+C0762,Female,55,Single,Not Graduate,Salaried,61153,52111,Car,12,11.69,629,Approved,No,West,2024-10-29
+C0763,Male,59,Divorced,Graduate,Salaried,97535,437829,Car,60,9.48,624,Approved,No,North,2024-12-06
+C0764,Female,49,Married,Not Graduate,Self-Employed,122023,221750,Home,48,9.88,413,Rejected,No,South,2024-09-26
+C0765,Male,49,Married,Not Graduate,Self-Employed,22581,125592,Personal,36,7.04,446,Rejected,No,North,2024-08-20
+C0766,Male,64,Single,Graduate,Self-Employed,71717,239000,Home,48,11.27,465,Approved,No,West,2024-06-21
+C0767,Male,36,Married,Graduate,Salaried,22763,260989,Education,48,8.59,678,Approved,Yes,West,2024-06-23
+C0768,Female,64,Single,Graduate,Self-Employed,112910,327137,Car,60,14.96,438,Approved,No,West,2024-11-10
+C0769,Female,30,Divorced,Graduate,Self-Employed,75480,133652,Home,24,9.8,598,Approved,Yes,South,2024-04-23
+C0770,Male,50,Single,Graduate,Salaried,58759,407064,Home,36,9.86,575,Rejected,Yes,South,2024-01-02
+C0771,Male,45,Single,Graduate,Self-Employed,96067,83672,Car,24,10.66,477,Approved,No,West,2024-07-06
+C0772,Male,59,Divorced,Not Graduate,Self-Employed,138094,255351,Personal,72,14.17,653,Rejected,No,West,2024-08-06
+C0773,Male,40,Married,Not Graduate,Self-Employed,45307,333269,Home,48,13.01,453,Rejected,No,South,2024-04-02
+C0774,Female,25,Single,Graduate,Self-Employed,116371,222516,Car,72,9.51,500,Approved,No,South,2024-07-14
+C0775,Female,21,Single,Not Graduate,Salaried,31064,384653,Personal,12,12.19,414,Approved,No,South,2024-10-30
+C0776,Male,50,Divorced,Graduate,Self-Employed,96848,66602,Education,48,10.86,367,Approved,No,East,2024-08-01
+C0777,Male,23,Married,Not Graduate,Self-Employed,57548,208117,Car,24,9.92,744,Approved,No,South,2024-11-08
+C0778,Female,34,Single,Not Graduate,Salaried,56945,242069,Home,48,6.92,744,Approved,No,West,2024-03-30
+C0779,Female,50,Divorced,Graduate,Self-Employed,67937,47222,Education,12,9.64,625,Approved,No,East,2024-07-04
+C0780,Male,24,Single,Graduate,Salaried,26476,316367,Personal,60,7.46,658,Rejected,No,South,2024-11-03
+C0781,Male,38,Divorced,Graduate,Salaried,71756,246084,Personal,72,14.15,444,Approved,No,West,2024-07-19
+C0782,Male,57,Married,Not Graduate,Salaried,110101,247318,Car,72,8.35,574,Approved,Yes,North,2024-04-11
+C0783,Female,45,Married,Graduate,Self-Employed,22382,70333,Car,24,14.52,808,Approved,No,East,2024-07-20
+C0784,Female,21,Married,Not Graduate,Salaried,69683,188804,Car,48,10.33,478,Approved,No,West,2024-05-11
+C0785,Female,35,Married,Graduate,Salaried,107999,389794,Personal,24,11.32,776,Approved,No,North,2024-08-18
+C0786,Male,29,Single,Not Graduate,Salaried,65276,54420,Education,60,10.43,713,Rejected,Yes,West,2024-04-11
+C0787,Male,35,Single,Not Graduate,Self-Employed,53402,80504,Personal,48,6.29,452,Approved,No,South,2024-10-07
+C0788,Female,44,Married,Graduate,Self-Employed,111881,7462,Home,48,8.76,403,Approved,No,South,2024-12-11
+C0789,Female,24,Married,Not Graduate,Self-Employed,130300,276604,Personal,24,5.99,374,Approved,No,North,2024-11-10
+C0790,Male,32,Married,Not Graduate,Self-Employed,46946,104319,Home,24,11.23,427,Approved,No,South,2024-07-10
+C0791,Female,57,Single,Graduate,Self-Employed,99698,261674,Education,12,9.47,644,Rejected,Yes,West,2024-04-20
+C0792,Female,57,Married,Not Graduate,Self-Employed,134690,145347,Car,60,12.78,830,Approved,No,North,2024-05-12
+C0793,Male,63,Married,Graduate,Self-Employed,132309,492429,Car,12,7.2,458,Rejected,No,West,2024-02-13
+C0794,Female,26,Married,Graduate,Salaried,93933,149341,Personal,72,6.65,837,Approved,No,West,2024-02-20
+C0795,Male,59,Divorced,Graduate,Salaried,42335,134593,Car,48,9.06,725,Approved,No,West,2024-04-10
+C0796,Male,44,Married,Graduate,Salaried,65095,127672,Education,24,14.27,322,Approved,Yes,South,2024-05-22
+C0797,Male,31,Divorced,Not Graduate,Salaried,99930,464158,Car,48,12.1,346,Approved,No,South,2024-11-17
+C0798,Male,33,Divorced,Not Graduate,Self-Employed,149974,340064,Personal,48,9.19,824,Approved,No,West,2024-10-27
+C0799,Male,54,Married,Not Graduate,Salaried,47197,289697,Education,36,10.17,443,Rejected,Yes,East,2024-07-22
+C0800,Male,45,Divorced,Graduate,Salaried,147619,422582,Home,72,5.84,718,Approved,No,West,2024-01-20
+C0801,Male,27,Married,Not Graduate,Salaried,42010,49036,Personal,36,14.85,384,Approved,No,West,2024-12-08
+C0802,Female,24,Single,Not Graduate,Salaried,44123,153441,Home,48,11.66,715,Approved,Yes,North,2024-10-18
+C0803,Male,28,Single,Graduate,Self-Employed,107923,147867,Education,24,7.85,781,Approved,No,West,2024-09-01
+C0804,Male,40,Single,Graduate,Self-Employed,22890,75021,Personal,48,10.86,755,Approved,Yes,South,2024-05-04
+C0805,Female,49,Single,Not Graduate,Self-Employed,113305,374349,Personal,72,6.09,596,Approved,No,North,2024-09-09
+C0806,Female,30,Divorced,Graduate,Salaried,129162,466370,Education,36,14.66,411,Approved,No,East,2024-12-16
+C0807,Female,63,Married,Graduate,Self-Employed,140927,166215,Car,24,6.75,529,Approved,No,North,2024-10-22
+C0808,Male,54,Married,Graduate,Salaried,28026,427641,Personal,48,11.48,395,Approved,No,East,2024-08-01
+C0809,Female,46,Married,Graduate,Self-Employed,84925,355353,Personal,60,7.45,677,Approved,No,North,2024-05-24
+C0810,Male,61,Single,Not Graduate,Self-Employed,88842,342283,Home,72,12.18,455,Approved,No,North,2024-09-24
+C0811,Male,23,Single,Graduate,Self-Employed,53665,241304,Car,72,12.77,720,Approved,Yes,East,2024-02-22
+C0812,Male,26,Married,Graduate,Self-Employed,29277,10368,Home,60,11.73,404,Rejected,No,South,2024-12-25
+C0813,Male,25,Single,Graduate,Self-Employed,62239,140693,Home,48,11.14,629,Approved,No,South,2024-05-02
+C0814,Female,25,Married,Graduate,Salaried,67664,63829,Car,72,13.92,738,Approved,No,South,2024-04-14
+C0815,Female,43,Married,Graduate,Self-Employed,68008,396180,Car,24,5.79,431,Approved,No,North,2024-12-19
+C0816,Male,29,Married,Graduate,Salaried,34683,458510,Education,48,8.31,681,Approved,No,West,2024-07-17
+C0817,Male,55,Married,Graduate,Salaried,20670,281863,Car,48,7.48,437,Rejected,No,North,2024-02-20
+C0818,Male,40,Married,Graduate,Salaried,109211,34227,Personal,36,14.88,569,Approved,Yes,West,2024-06-09
+C0819,Female,62,Married,Not Graduate,Salaried,37889,114430,Car,72,8.89,849,Rejected,No,West,2024-02-29
+C0820,Male,55,Married,Graduate,Salaried,75612,405782,Education,72,12.33,695,Rejected,Yes,South,2024-01-17
+C0821,Male,38,Single,Not Graduate,Self-Employed,64535,17306,Education,60,11.85,763,Approved,No,West,2024-09-07
+C0822,Female,37,Married,Graduate,Self-Employed,98542,58822,Education,36,7.12,749,Approved,Yes,North,2024-09-26
+C0823,Female,44,Married,Graduate,Self-Employed,74319,29042,Car,36,7.39,630,Approved,Yes,North,2024-09-03
+C0824,Male,23,Single,Graduate,Self-Employed,134072,413302,Car,72,7.81,552,Approved,No,South,2024-09-22
+C0825,Female,52,Single,Graduate,Salaried,112067,153459,Home,48,9.11,584,Approved,No,East,2024-06-30
+C0826,Female,55,Single,Not Graduate,Self-Employed,41639,425258,Home,36,7.34,573,Approved,No,North,2024-05-07
+C0827,Male,58,Married,Graduate,Self-Employed,84712,94424,Personal,60,5.2,319,Approved,No,West,2024-03-26
+C0828,Female,33,Divorced,Graduate,Salaried,36633,187690,Home,36,13.79,538,Approved,No,North,2024-02-17
+C0829,Male,45,Divorced,Not Graduate,Salaried,141145,228122,Personal,60,14.66,569,Approved,Yes,North,2024-07-17
+C0830,Female,29,Single,Not Graduate,Self-Employed,54660,154395,Education,36,8.42,717,Rejected,No,North,2024-01-25
+C0831,Male,24,Divorced,Graduate,Self-Employed,88975,23019,Home,60,8.39,609,Approved,No,East,2024-03-07
+C0832,Male,34,Single,Not Graduate,Salaried,52172,342570,Car,36,5.07,330,Rejected,No,West,2024-11-13
+C0833,Male,57,Married,Not Graduate,Self-Employed,79197,45863,Home,36,11.8,403,Approved,No,South,2024-06-22
+C0834,Female,54,Divorced,Not Graduate,Self-Employed,121158,116023,Personal,24,13.25,485,Approved,No,North,2024-01-21
+C0835,Male,31,Married,Graduate,Self-Employed,78847,146355,Home,60,6.47,427,Approved,No,West,2024-12-05
+C0836,Female,61,Divorced,Graduate,Self-Employed,31577,416495,Education,60,6.6,509,Approved,Yes,West,2024-05-08
+C0837,Male,23,Married,Graduate,Salaried,97299,314143,Car,60,12.9,713,Approved,No,South,2024-05-07
+C0838,Male,48,Divorced,Not Graduate,Salaried,40176,67780,Personal,12,11.16,580,Approved,No,North,2024-05-06
+C0839,Female,49,Married,Graduate,Salaried,64386,290052,Car,36,5.45,552,Rejected,No,East,2024-11-22
+C0840,Male,29,Married,Not Graduate,Self-Employed,83972,197656,Car,60,11.23,318,Approved,No,West,2024-06-11
+C0841,Male,23,Divorced,Graduate,Self-Employed,140018,393422,Personal,72,8.09,435,Approved,Yes,South,2024-02-03
+C0842,Female,45,Married,Graduate,Self-Employed,109791,380146,Car,12,8.69,522,Rejected,Yes,East,2024-03-12
+C0843,Male,54,Married,Not Graduate,Self-Employed,61003,448441,Car,24,12.7,302,Rejected,No,West,2024-10-11
+C0844,Male,32,Married,Graduate,Self-Employed,39996,174024,Home,60,13.11,535,Approved,No,North,2024-01-01
+C0845,Male,62,Divorced,Not Graduate,Salaried,120922,105706,Car,60,9.0,764,Approved,Yes,West,2024-07-11
+C0846,Male,29,Divorced,Not Graduate,Self-Employed,106598,173735,Car,12,14.47,527,Rejected,No,East,2024-01-02
+C0847,Female,35,Married,Graduate,Self-Employed,55931,127019,Car,36,9.06,798,Approved,No,East,2024-02-05
+C0848,Female,60,Married,Not Graduate,Salaried,144168,376852,Car,72,12.72,820,Approved,No,North,2024-04-02
+C0849,Male,45,Divorced,Graduate,Self-Employed,55710,197453,Personal,24,9.84,438,Approved,No,North,2024-09-01
+C0850,Female,25,Divorced,Graduate,Salaried,143099,184001,Education,60,13.98,575,Rejected,No,South,2024-03-11
+C0851,Male,31,Married,Not Graduate,Salaried,54693,276487,Home,36,14.08,590,Approved,No,North,2024-01-25
+C0852,Female,54,Married,Graduate,Salaried,55740,343317,Car,72,5.87,352,Rejected,No,South,2024-01-26
+C0853,Male,44,Married,Not Graduate,Salaried,97241,105260,Car,72,14.36,409,Approved,No,East,2024-04-21
+C0854,Male,35,Single,Graduate,Salaried,128944,175863,Personal,24,13.26,303,Rejected,No,East,2024-04-15
+C0855,Male,58,Divorced,Graduate,Self-Employed,113583,165206,Education,48,12.91,346,Approved,No,West,2024-04-18
+C0856,Male,28,Single,Graduate,Salaried,96502,183173,Car,72,7.01,393,Approved,No,West,2024-06-26
+C0857,Male,25,Divorced,Graduate,Salaried,37374,74443,Personal,48,13.05,512,Rejected,No,South,2024-09-13
+C0858,Male,46,Divorced,Graduate,Self-Employed,96674,235183,Home,72,13.5,735,Approved,No,North,2024-12-10
+C0859,Female,38,Divorced,Not Graduate,Self-Employed,136500,324674,Home,24,7.89,807,Approved,No,North,2024-08-17
+C0860,Male,26,Divorced,Not Graduate,Salaried,101471,445015,Car,12,14.52,504,Approved,No,West,2024-07-10
+C0861,Female,57,Divorced,Not Graduate,Self-Employed,65913,140899,Car,24,5.5,680,Approved,Yes,East,2024-04-28
+C0862,Male,33,Divorced,Not Graduate,Self-Employed,143683,101143,Education,24,6.5,372,Approved,No,South,2024-09-13
+C0863,Female,48,Divorced,Not Graduate,Salaried,86025,198725,Education,12,10.38,815,Approved,No,East,2024-09-21
+C0864,Female,25,Single,Not Graduate,Salaried,64516,149771,Car,12,10.76,375,Approved,No,East,2024-09-07
+C0865,Female,33,Married,Graduate,Self-Employed,107796,489635,Personal,36,11.45,376,Approved,No,North,2024-03-14
+C0866,Male,37,Married,Graduate,Salaried,46069,381671,Education,72,5.17,709,Approved,No,South,2024-08-20
+C0867,Male,60,Single,Not Graduate,Salaried,138333,253044,Car,36,14.6,405,Approved,No,East,2024-01-13
+C0868,Female,52,Single,Not Graduate,Self-Employed,76233,141385,Education,12,5.45,775,Rejected,Yes,West,2024-01-04
+C0869,Male,49,Single,Graduate,Salaried,104811,149670,Car,48,6.43,574,Approved,No,West,2024-05-28
+C0870,Female,23,Single,Graduate,Salaried,79049,116362,Home,48,5.14,387,Approved,No,North,2024-07-28
+C0871,Male,60,Divorced,Graduate,Salaried,121820,251517,Car,24,10.67,376,Rejected,No,West,2024-06-09
+C0872,Female,54,Married,Not Graduate,Salaried,138028,295951,Home,60,14.32,376,Approved,No,West,2024-08-22
+C0873,Female,60,Divorced,Not Graduate,Salaried,59178,468639,Education,24,11.66,741,Rejected,No,East,2024-02-13
+C0874,Male,47,Married,Not Graduate,Self-Employed,52821,205462,Car,24,13.23,839,Rejected,No,West,2024-11-01
+C0875,Female,33,Married,Graduate,Self-Employed,71727,181298,Education,60,5.13,544,Rejected,Yes,West,2024-09-24
+C0876,Male,53,Single,Graduate,Salaried,80935,64550,Home,72,10.42,681,Approved,No,East,2024-09-05
+C0877,Female,26,Divorced,Not Graduate,Self-Employed,36999,478288,Car,12,9.6,441,Rejected,No,North,2024-08-06
+C0878,Female,44,Single,Not Graduate,Salaried,82522,270702,Education,48,9.99,667,Rejected,No,North,2024-08-05
+C0879,Male,39,Divorced,Graduate,Salaried,58712,473524,Home,24,5.72,383,Approved,No,South,2024-03-19
+C0880,Male,36,Married,Graduate,Salaried,84551,317257,Education,60,11.84,442,Approved,No,West,2024-08-08
+C0881,Male,60,Single,Graduate,Salaried,60172,320143,Personal,36,10.03,651,Approved,No,East,2024-02-07
+C0882,Female,48,Single,Graduate,Salaried,53722,191950,Home,24,12.65,844,Approved,No,South,2024-04-13
+C0883,Male,53,Married,Not Graduate,Self-Employed,30625,434559,Home,48,9.85,451,Approved,Yes,North,2024-05-19
+C0884,Female,61,Married,Graduate,Self-Employed,87165,63219,Home,12,6.49,457,Approved,No,North,2024-03-21
+C0885,Female,33,Married,Graduate,Salaried,96509,171258,Car,24,11.48,745,Approved,No,East,2024-09-12
+C0886,Male,63,Single,Graduate,Self-Employed,26859,435182,Car,24,6.72,602,Approved,No,South,2024-09-14
+C0887,Male,45,Divorced,Not Graduate,Salaried,61609,169841,Car,72,13.72,749,Approved,No,South,2024-03-28
+C0888,Female,62,Single,Not Graduate,Self-Employed,63307,256004,Personal,60,11.13,523,Approved,No,East,2024-04-04
+C0889,Female,56,Divorced,Graduate,Salaried,130986,262336,Personal,36,6.57,342,Rejected,No,East,2024-11-19
+C0890,Male,47,Single,Graduate,Self-Employed,121582,241495,Home,36,14.62,563,Approved,No,South,2024-09-27
+C0891,Male,58,Single,Graduate,Salaried,41839,58218,Personal,12,10.18,302,Approved,No,North,2024-09-18
+C0892,Male,27,Married,Not Graduate,Salaried,47216,286373,Education,48,5.73,567,Approved,No,West,2024-10-06
+C0893,Male,25,Divorced,Not Graduate,Self-Employed,72953,342353,Home,12,11.27,315,Approved,No,North,2024-04-25
+C0894,Male,63,Single,Not Graduate,Self-Employed,104481,32877,Home,24,7.53,633,Rejected,No,East,2024-10-02
+C0895,Female,51,Single,Graduate,Salaried,80593,194073,Education,24,13.04,763,Rejected,No,South,2024-07-20
+C0896,Female,43,Married,Not Graduate,Self-Employed,92075,364281,Home,36,13.18,358,Approved,No,South,2024-07-06
+C0897,Female,62,Married,Graduate,Salaried,69522,305228,Personal,48,14.79,476,Rejected,No,West,2024-07-29
+C0898,Female,30,Divorced,Graduate,Self-Employed,119161,348924,Car,60,10.02,362,Approved,No,South,2024-01-09
+C0899,Male,52,Single,Graduate,Self-Employed,24886,491108,Education,48,9.55,606,Approved,Yes,West,2024-10-20
+C0900,Male,63,Divorced,Not Graduate,Salaried,131249,152878,Personal,24,12.53,545,Approved,No,North,2024-12-30
+C0901,Male,50,Single,Graduate,Self-Employed,27485,224707,Education,60,6.32,588,Rejected,No,North,2024-04-02
+C0902,Female,59,Divorced,Not Graduate,Self-Employed,51455,246249,Education,48,10.47,631,Approved,No,South,2024-09-05
+C0903,Female,51,Married,Not Graduate,Salaried,131984,42034,Home,48,10.46,826,Approved,No,South,2024-04-19
+C0904,Male,38,Single,Graduate,Self-Employed,36767,176389,Home,60,5.89,554,Rejected,No,East,2024-01-24
+C0905,Male,56,Divorced,Graduate,Salaried,132701,322612,Personal,24,9.18,809,Approved,No,East,2024-10-10
+C0906,Female,22,Married,Not Graduate,Salaried,48453,417310,Education,48,13.53,762,Approved,No,South,2024-08-13
+C0907,Female,34,Married,Graduate,Salaried,96280,193868,Home,60,13.56,498,Rejected,No,South,2024-09-12
+C0908,Male,33,Divorced,Not Graduate,Salaried,122638,15589,Home,72,5.99,570,Approved,No,North,2024-05-22
+C0909,Male,49,Single,Graduate,Salaried,73442,62221,Education,72,5.91,363,Approved,No,South,2024-05-07
+C0910,Female,32,Single,Not Graduate,Self-Employed,71877,260927,Personal,24,7.63,529,Approved,Yes,East,2024-05-29
+C0911,Male,59,Married,Not Graduate,Salaried,32226,268801,Personal,60,13.75,548,Approved,No,North,2024-07-15
+C0912,Male,22,Single,Not Graduate,Salaried,113405,365444,Education,72,6.29,545,Approved,No,West,2024-06-07
+C0913,Male,52,Single,Not Graduate,Self-Employed,42588,122229,Personal,60,12.2,456,Approved,No,East,2024-04-04
+C0914,Female,33,Single,Graduate,Self-Employed,98976,306675,Home,48,6.01,387,Approved,No,East,2024-06-07
+C0915,Female,47,Married,Graduate,Self-Employed,51709,57227,Education,24,11.23,612,Approved,No,North,2024-03-26
+C0916,Female,61,Divorced,Not Graduate,Salaried,67788,270308,Home,72,8.56,365,Rejected,Yes,West,2024-01-13
+C0917,Female,37,Single,Not Graduate,Salaried,108031,98078,Car,48,12.89,319,Rejected,Yes,East,2024-09-20
+C0918,Female,60,Married,Graduate,Salaried,57019,482189,Car,12,7.34,332,Approved,No,South,2024-05-16
+C0919,Female,51,Married,Graduate,Self-Employed,64948,308391,Personal,12,11.39,372,Approved,No,East,2024-02-26
+C0920,Female,54,Divorced,Graduate,Salaried,85133,240113,Car,24,7.36,642,Rejected,Yes,North,2024-01-19
+C0921,Male,44,Single,Graduate,Self-Employed,134444,417817,Home,72,12.14,432,Approved,No,North,2024-10-14
+C0922,Male,55,Single,Graduate,Salaried,86458,492182,Car,72,13.74,354,Approved,No,North,2024-01-16
+C0923,Male,26,Divorced,Graduate,Self-Employed,137603,55599,Home,72,6.27,360,Rejected,No,East,2024-08-27
+C0924,Male,39,Divorced,Not Graduate,Salaried,47526,469761,Personal,60,13.67,819,Rejected,No,West,2024-11-27
+C0925,Male,50,Married,Graduate,Salaried,93493,251367,Personal,48,10.94,571,Rejected,No,South,2024-11-01
+C0926,Male,27,Married,Graduate,Salaried,148585,402768,Home,72,6.27,545,Rejected,No,North,2024-07-14
+C0927,Male,30,Divorced,Not Graduate,Self-Employed,72198,407633,Car,48,9.28,475,Approved,No,West,2024-10-30
+C0928,Female,61,Single,Graduate,Self-Employed,134100,194651,Personal,24,6.61,616,Approved,No,South,2024-01-30
+C0929,Female,52,Married,Graduate,Salaried,143854,73207,Education,72,12.0,430,Approved,No,North,2024-12-08
+C0930,Male,54,Married,Graduate,Salaried,119534,339199,Personal,24,12.59,401,Approved,No,South,2024-04-11
+C0931,Male,48,Single,Graduate,Salaried,63395,369410,Car,72,6.06,609,Approved,Yes,South,2024-12-25
+C0932,Female,35,Married,Graduate,Self-Employed,44031,345414,Education,12,10.06,591,Rejected,No,West,2024-01-30
+C0933,Male,50,Single,Not Graduate,Salaried,95542,116426,Car,36,13.15,794,Rejected,No,South,2024-05-18
+C0934,Male,57,Single,Graduate,Salaried,145814,139794,Home,24,14.36,660,Approved,No,North,2024-05-07
+C0935,Female,49,Single,Not Graduate,Salaried,57701,337586,Education,72,10.14,637,Rejected,No,West,2024-08-06
+C0936,Male,42,Divorced,Not Graduate,Salaried,132599,362776,Car,36,14.5,309,Rejected,No,East,2024-12-16
+C0937,Female,24,Divorced,Graduate,Self-Employed,45939,176103,Education,24,10.36,348,Approved,No,East,2024-05-20
+C0938,Male,40,Divorced,Not Graduate,Self-Employed,69145,215307,Car,60,8.94,786,Approved,No,West,2024-08-16
+C0939,Female,52,Single,Graduate,Salaried,40324,26438,Education,72,13.48,620,Approved,No,East,2024-07-22
+C0940,Female,56,Single,Not Graduate,Salaried,42867,63819,Car,60,9.93,432,Approved,No,South,2024-06-13
+C0941,Female,24,Divorced,Not Graduate,Self-Employed,20203,48856,Home,12,9.72,382,Approved,No,North,2024-02-22
+C0942,Male,47,Married,Graduate,Self-Employed,36544,431792,Education,72,9.9,356,Approved,No,South,2024-12-28
+C0943,Female,37,Single,Graduate,Salaried,35899,309082,Education,12,13.47,675,Approved,No,West,2024-04-27
+C0944,Male,32,Married,Graduate,Self-Employed,49063,447244,Education,36,13.32,648,Approved,No,North,2024-09-10
+C0945,Male,42,Married,Graduate,Self-Employed,110880,64807,Education,24,9.04,570,Rejected,Yes,West,2024-10-31
+C0946,Male,37,Single,Graduate,Salaried,23748,317021,Home,48,8.33,782,Approved,No,West,2024-12-22
+C0947,Male,30,Single,Not Graduate,Self-Employed,125022,495999,Education,12,9.92,410,Rejected,No,West,2024-08-09
+C0948,Female,21,Married,Not Graduate,Self-Employed,137269,48461,Personal,48,10.73,375,Approved,No,South,2024-11-23
+C0949,Female,42,Married,Not Graduate,Salaried,86629,98474,Home,48,7.38,457,Approved,No,North,2024-09-14
+C0950,Male,46,Divorced,Not Graduate,Salaried,100764,438685,Personal,24,12.94,831,Rejected,No,North,2024-03-08
+C0951,Male,38,Divorced,Not Graduate,Self-Employed,40884,350280,Education,36,9.86,628,Approved,No,North,2024-06-18
+C0952,Female,34,Single,Not Graduate,Salaried,45183,287579,Car,24,8.34,421,Approved,No,South,2024-08-31
+C0953,Male,49,Divorced,Not Graduate,Self-Employed,101570,220189,Personal,72,6.07,340,Rejected,No,East,2024-12-09
+C0954,Female,32,Divorced,Graduate,Salaried,91246,412407,Education,12,7.39,466,Approved,No,South,2024-05-01
+C0955,Male,56,Divorced,Graduate,Self-Employed,128036,351870,Personal,48,14.49,322,Approved,No,South,2024-08-20
+C0956,Male,55,Divorced,Not Graduate,Salaried,39259,259730,Education,24,8.05,578,Approved,No,West,2024-12-04
+C0957,Female,32,Married,Not Graduate,Self-Employed,55959,251732,Education,24,6.69,768,Rejected,No,North,2024-03-05
+C0958,Male,27,Single,Graduate,Self-Employed,136525,425602,Education,24,9.61,699,Approved,No,North,2024-02-26
+C0959,Female,49,Divorced,Graduate,Self-Employed,53457,167793,Car,12,8.07,308,Approved,Yes,East,2024-02-22
+C0960,Male,31,Married,Graduate,Salaried,105679,59786,Personal,36,5.35,312,Approved,Yes,East,2024-11-02
+C0961,Male,53,Married,Graduate,Salaried,145829,280848,Home,24,8.23,351,Approved,No,West,2024-06-09
+C0962,Male,26,Married,Not Graduate,Self-Employed,148216,61635,Home,12,10.44,508,Rejected,Yes,North,2024-08-13
+C0963,Female,35,Divorced,Graduate,Self-Employed,22103,400339,Home,48,10.52,849,Approved,Yes,East,2024-09-19
+C0964,Male,52,Divorced,Not Graduate,Salaried,85901,357854,Home,72,8.57,701,Approved,No,East,2024-03-15
+C0965,Male,31,Single,Not Graduate,Salaried,132314,245909,Education,60,9.47,490,Approved,Yes,North,2024-09-09
+C0966,Male,43,Divorced,Not Graduate,Salaried,64535,250984,Personal,12,14.66,350,Rejected,No,South,2024-12-20
+C0967,Male,46,Divorced,Graduate,Salaried,36103,330137,Personal,60,8.77,692,Approved,No,East,2024-10-15
+C0968,Female,54,Married,Graduate,Salaried,118046,117752,Car,24,7.58,599,Rejected,No,North,2024-06-12
+C0969,Female,54,Single,Not Graduate,Salaried,110012,216194,Personal,24,7.43,495,Rejected,No,East,2024-05-03
+C0970,Male,49,Divorced,Not Graduate,Self-Employed,98278,233584,Personal,12,9.58,716,Approved,No,West,2024-10-29
+C0971,Female,24,Divorced,Not Graduate,Salaried,32391,423632,Personal,60,12.6,719,Approved,No,East,2024-07-21
+C0972,Male,37,Married,Graduate,Self-Employed,122476,137886,Car,24,7.06,821,Approved,No,North,2024-12-17
+C0973,Male,55,Married,Not Graduate,Salaried,48901,83537,Home,48,12.09,655,Rejected,No,East,2024-08-27
+C0974,Male,33,Divorced,Graduate,Salaried,140721,317402,Personal,36,5.21,447,Approved,Yes,West,2024-04-24
+C0975,Female,61,Single,Not Graduate,Self-Employed,117537,152580,Car,36,9.19,664,Approved,No,West,2024-05-07
+C0976,Female,59,Single,Not Graduate,Self-Employed,101159,90166,Car,24,12.76,663,Rejected,No,East,2024-12-07
+C0977,Female,35,Married,Not Graduate,Salaried,87914,214988,Education,60,8.39,701,Approved,No,East,2024-08-26
+C0978,Female,49,Married,Graduate,Self-Employed,70357,380854,Car,72,10.64,791,Approved,No,West,2024-08-25
+C0979,Female,49,Divorced,Graduate,Self-Employed,106908,302843,Home,24,7.05,528,Approved,No,West,2024-08-12
+C0980,Female,31,Married,Not Graduate,Self-Employed,130335,313479,Personal,72,12.42,836,Approved,No,South,2024-10-18
+C0981,Female,52,Divorced,Graduate,Self-Employed,58437,313950,Car,72,5.52,567,Rejected,No,South,2024-08-01
+C0982,Female,22,Single,Not Graduate,Salaried,55503,344997,Home,60,13.53,704,Approved,No,West,2024-05-17
+C0983,Female,34,Single,Graduate,Self-Employed,116282,199840,Car,72,6.98,310,Approved,Yes,East,2024-01-12
+C0984,Male,40,Divorced,Graduate,Salaried,113459,302883,Car,48,13.74,619,Rejected,No,North,2024-06-08
+C0985,Female,42,Married,Graduate,Salaried,95403,39785,Car,60,8.53,425,Approved,No,East,2024-10-30
+C0986,Female,31,Single,Not Graduate,Salaried,61258,168052,Car,24,12.23,605,Rejected,No,East,2024-10-04
+C0987,Female,47,Married,Graduate,Salaried,53724,487551,Car,48,8.19,810,Rejected,Yes,South,2024-04-16
+C0988,Female,23,Single,Graduate,Self-Employed,84286,236791,Home,12,14.06,388,Approved,No,South,2024-03-05
+C0989,Female,37,Divorced,Not Graduate,Self-Employed,94842,492918,Personal,36,6.27,654,Approved,No,South,2024-11-14
+C0990,Female,64,Divorced,Not Graduate,Salaried,124927,352160,Personal,24,6.79,651,Rejected,No,West,2024-04-27
+C0991,Female,48,Divorced,Not Graduate,Salaried,34908,399825,Personal,24,9.93,313,Approved,No,West,2024-01-21
+C0992,Female,49,Single,Not Graduate,Salaried,112617,71253,Personal,24,5.82,556,Approved,Yes,East,2024-06-24
+C0993,Female,41,Married,Graduate,Salaried,70626,483697,Home,48,6.96,508,Rejected,No,East,2024-10-29
+C0994,Female,36,Married,Graduate,Self-Employed,57228,96128,Education,12,14.44,580,Approved,No,North,2024-06-07
+C0995,Female,57,Married,Graduate,Salaried,43386,426357,Education,60,14.76,742,Rejected,No,East,2024-09-29
+C0996,Male,40,Single,Graduate,Self-Employed,66754,166081,Home,12,8.76,688,Approved,No,East,2024-08-05
+C0997,Male,26,Single,Graduate,Salaried,130942,394725,Home,48,14.23,782,Approved,No,South,2024-12-26
+C0998,Female,39,Single,Not Graduate,Salaried,48302,115966,Car,24,10.45,446,Approved,No,South,2024-01-05
+C0999,Female,25,Single,Graduate,Salaried,80815,142854,Car,36,7.7,578,Rejected,Yes,South,2024-11-23
+C1000,Male,23,Single,Graduate,Salaried,141084,490288,Car,24,12.02,820,Approved,No,South,2024-07-09
