@@ -52,7 +52,7 @@ The dashboard provides a comprehensive view of loan distribution, approval trend
 ---
 
 ## 📸 Dashboard Preview
-![Loan Performance and Customer Demographics](Dashboard1.png)
+![Loan Performance and Customer Demographics]Dashboard 1.png)
 
 ---
 
